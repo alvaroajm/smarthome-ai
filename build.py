@@ -866,6 +866,26 @@ def untranslated(own: list[Page], foreign: list[Page]) -> list[Page]:
     return [p for p in foreign if p.section == "artigo" and p.key not in own_keys]
 
 
+def home_faq_ld(body: str, lang: str) -> dict:
+    """Use the visible beginner questions and their introductory paragraphs."""
+    pairs = re.findall(r"<h([23])(?: [^>]*)?>([^<]+\?)</h\1>\s*<p>([^<]+)</p>", body)
+    if len(pairs) != 4:
+        raise ValueError(f"Expected four visible home questions in {lang}, found {len(pairs)}")
+    url = SITE["url"] + "/" + LANGS[lang]["prefix"]
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": url + "#faq",
+        "url": url,
+        "inLanguage": LANGS[lang]["html_lang"],
+        "mainEntity": [
+            {"@type": "Question", "name": html_lib.unescape(q).strip(),
+             "acceptedAnswer": {"@type": "Answer", "text": html_lib.unescape(a).strip()}}
+            for _, q, a in pairs
+        ],
+    }
+
+
 def build_home(lang: str, own: list[Page], foreign: list[Page], alts_for) -> None:
     cfg = LANGS[lang]
     ui = cfg["ui"]
@@ -892,7 +912,7 @@ def build_home(lang: str, own: list[Page], foreign: list[Page], alts_for) -> Non
     home_title = ("Casa inteligente com Home Assistant, do zero" if lang == "pt"
                   else "Smart Home AI | Home Assistant and ESPHome guides")
     ctx = base_context(lang, home_title, cfg["description"], url,
-                       alts_for("home", url), body, "home")
+                       alts_for("home", url), body, "home", extra_head=jsonld(home_faq_ld(body, lang)))
     write(out_path(url), render(tpl_base, ctx))
     log(url)
 
