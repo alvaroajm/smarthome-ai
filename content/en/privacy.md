@@ -9,7 +9,7 @@ order: 4
 section: pagina
 reading: 4 min read
 date: 2026-10-09
-updated: 2026-10-20
+updated: 2026-12-23
 tags: [Privacy, Cookies]
 ---
 
@@ -25,9 +25,7 @@ browser's site-data settings.
 
 ## Hosting and security
 
-The site is hosted on Cloudflare Pages. To deliver pages and protect the service, Cloudflare may
-process technical connection data, such as IP address, browser, requested page and time.
-See [Cloudflare's Privacy policy](https://www.cloudflare.com/privacypolicy/) for this provider's practices.
+[GitHub Pages](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) hosts this site and may process technical request data including IP address and access time. [Cloudflare](https://www.cloudflare.com/privacypolicy/) manages DNS for the domain.
 
 ## Traffic metrics
 
@@ -70,4 +68,4 @@ To ask questions or exercise rights concerning data under the site's responsibil
 above. Data held by third parties may also require a request directly to that provider.
 This policy will be updated when the services and uses described here change.
 
-Updated on **October 20, 2026**.
+Updated on **December 23, 2026**.

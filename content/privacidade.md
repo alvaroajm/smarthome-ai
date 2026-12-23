@@ -8,7 +8,7 @@ order: 21
 section: pagina
 reading: 4 min de leitura
 date: 2026-10-09
-updated: 2026-10-20
+updated: 2026-12-23
 tags: [Privacidade, Cookies]
 ---
 
@@ -24,10 +24,7 @@ nas configurações de dados do navegador.
 
 ## Hospedagem e segurança
 
-O site é hospedado no Cloudflare Pages. Ao entregar as páginas e proteger o serviço, a Cloudflare
-pode processar dados técnicos de conexão, como endereço IP, navegador, página solicitada e horário.
-Consulte a [Política de privacidade da Cloudflare](https://www.cloudflare.com/privacypolicy/)
-para informações sobre o tratamento realizado por esse fornecedor.
+O [GitHub Pages](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) hospeda o site e pode processar dados técnicos das solicitações, como o endereço IP e o horário de acesso. A [Cloudflare](https://www.cloudflare.com/privacypolicy/) gerencia o DNS do domínio.
 
 ## Métricas de acesso
 
@@ -71,4 +68,4 @@ Para pedir esclarecimentos ou exercer direitos relacionados aos dados sob respon
 escreva para o contato acima. Dados mantidos por terceiros também podem exigir solicitação diretamente
 ao fornecedor. Esta política será atualizada quando os serviços e usos descritos mudarem.
 
-Atualizada em **20 de outubro de 2026**.
+Atualizada em **23 de dezembro de 2026**.
