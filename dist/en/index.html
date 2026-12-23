@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Smart home with Home Assistant, from scratch · SmartHome-AI</title>
+  <title>Smart Home AI | Home Assistant and ESPHome guides · SmartHome-AI</title>
   <meta name="description" content="Smart homes for beginners: compare platforms, set up Home Assistant OS and connect lights and sensors with Zigbee, ZBT-2 and ZHA. Visual steps, no code.">
   <meta name="author" content="Álvaro Menezes">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SmartHome-AI">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Smart home with Home Assistant, from scratch · SmartHome-AI">
+  <meta property="og:title" content="Smart Home AI | Home Assistant and ESPHome guides · SmartHome-AI">
   <meta property="og:description" content="Smart homes for beginners: compare platforms, set up Home Assistant OS and connect lights and sensors with Zigbee, ZBT-2 and ZHA. Visual steps, no code.">
   <meta property="og:url" content="https://smarthome-ai.com/en/">
   <meta property="og:image" content="https://smarthome-ai.com/static/img/og-smarthome-ai.jpg">
@@ -25,7 +25,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="SmartHome-AI — Intelligence for your home">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Smart home with Home Assistant, from scratch · SmartHome-AI">
+  <meta name="twitter:title" content="Smart Home AI | Home Assistant and ESPHome guides · SmartHome-AI">
   <meta name="twitter:description" content="Smart homes for beginners: compare platforms, set up Home Assistant OS and connect lights and sensors with Zigbee, ZBT-2 and ZHA. Visual steps, no code.">
   <meta name="twitter:image" content="https://smarthome-ai.com/static/img/og-smarthome-ai.jpg">
   <meta name="twitter:image:alt" content="SmartHome-AI — Intelligence for your home">
@@ -56,6 +56,12 @@
     gtag('js', new Date());
     gtag('config', 'G-5LHWWRMJW0');
     gtag('config', 'AW-18463774874');
+    document.addEventListener('click', function(e) {
+      const a = e.target.closest('main a[href]');
+      if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant)\/$/.test(a.pathname))
+        gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
+    });
   </script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SmartHome-AI","alternateName":"SmartHome-AI — Intelligence for your home","url":"https://smarthome-ai.com/en/","inLanguage":"en","description":"Smart homes for beginners: compare platforms, set up Home Assistant OS and connect lights and sensors with Zigbee, ZBT-2 and ZHA. Visual steps, no code.","publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}}}</script>
 </head>
 <body class="home"
@@ -125,6 +131,7 @@
 <a class="house-preview" href="#entenda-ha"><img src="/static/img/home-comfort.webp?v=20261021" alt="A living room with warm lighting, a sensor and a smart speaker" width="1024" height="683" fetchpriority="high"><span class="preview-caption"><span>Start with a light or a sensor</span><strong>More everyday comfort ↗</strong></span></a>
 </div></section>
 <nav class="explore-nav wrap" aria-label="On this page"><a href="#casa-inteligente">The basics</a><a href="#casa-interativa">Try it</a><a href="#plataformas">Platforms</a><a href="#hardware-haos">Hardware</a><a href="#primeiros-passos">HAOS</a><a href="#zigbee-inicio">Zigbee</a><a href="#primeira-automacao">Automation</a><a href="#minha-instalacao">My setup</a></nav>
+<nav class="explore-nav wrap" aria-label="Project guides"><a href="/en/esphome-examples/">ESPHome examples</a><a href="/en/esphome-esp32/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="esphome" src="/static/img/brands/esphome.svg?v=cfbe720f" width="32" height="32" alt="" decoding="async"></span>ESP32 setup</a><a href="/en/home-assistant/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="home-assistant" src="/static/img/brands/home-assistant.svg?v=53c14d37" width="32" height="32" alt="" decoding="async"></span>Home Assistant</a></nav>
 <section class="wrap section home-installation" id="minha-instalacao" aria-labelledby="installation-title">
   <img src="/static/img/casa-do-autor/sala-vista-geral.jpg?v=20261021" alt="My living room with lighting around the TV wall, a piano and dining area." width="1280" height="960" loading="lazy" decoding="async">
   <div><p class="eyebrow">At my home</p><h2 id="installation-title">Inside my smart home.</h2><p>Explore the equipment I use at home: Home Assistant OS on a mini-PC, WLED and Philips Hue lighting, Alexa, Apple HomeKit, and an ESP32-S3 display with ESPHome. Original photos and details of the installed setup.</p><a class="btn btn-primary" href="/minha-instalacao/">Explore my setup (Portuguese) →</a></div>

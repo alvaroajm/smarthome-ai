@@ -9,9 +9,9 @@ icon: chip
 order: 106
 featured: false
 section: artigo
-reading: 6 examples
+reading: 9 examples
 date: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [ESPHome, ESP32, YAML, Examples, Thread]
 ---
 
@@ -21,6 +21,7 @@ New to ESPHome? Start with the [Sensors with ESPHome and ESP32](/en/esphome-esp3
 
 ## Index
 
+- [Wi-Fi signal and uptime](#wifi-uptime)
 - [A Bluetooth Proxy (ATOM-S3)](#example-bt-proxy)
 - [An infrared (IR) receiver](#example-ir)
 - [A Thread device (NanoC6)](#example-thread)
@@ -29,6 +30,23 @@ New to ESPHome? Start with the [Sensors with ESPHome and ESP32](/en/esphome-esp3
 - [A 7" wall panel for the whole home (Waveshare 7B)](#example-panel7b)
 - [A voice assistant with a display (AtomS3R + Echo Base)](#example-voice)
 - [An RFID/NFC reader with a display (AtomS3R + RFID 2)](#example-rfid)
+
+## Wi-Fi signal and uptime {#wifi-uptime}
+
+Add these two entries to the existing sensor list of an ESP32 with Wi-Fi and the Home Assistant API configured. Keep just one `sensor:` key.
+
+```yaml
+sensor:
+  - platform: wifi_signal
+    name: "WiFi RSSI"
+    update_interval: 60s
+  - platform: uptime
+    name: "Uptime"
+    update_interval: 60s
+
+```
+
+Check the two entities in [Home Assistant](/en/home-assistant/) after a minute. Compare RSSI at two locations. A value closer to zero means a stronger signal. If uptime starts over, the board restarted. Configuration validated with ESPHome 2026.12.2, without hardware testing.
 
 ## A ready-made example: a Bluetooth Proxy with the ATOM-S3 {#example-bt-proxy}
 

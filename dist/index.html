@@ -56,6 +56,12 @@
     gtag('js', new Date());
     gtag('config', 'G-5LHWWRMJW0');
     gtag('config', 'AW-18463774874');
+    document.addEventListener('click', function(e) {
+      const a = e.target.closest('main a[href]');
+      if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant)\/$/.test(a.pathname))
+        gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
+    });
   </script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SmartHome-AI","alternateName":"SmartHome-AI — Inteligência para o seu lar","url":"https://smarthome-ai.com/","inLanguage":"pt-BR","description":"Casa inteligente para iniciantes: entenda as plataformas, instale o Home Assistant OS e conecte luzes e sensores com Zigbee, ZBT-2 e ZHA. Passo a passo pelas telas.","publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}}}</script>
 </head>
 <body class="home"
@@ -124,6 +130,7 @@
 <a class="house-preview" href="#entenda-ha"><img src="/static/img/home-comfort.webp?v=20261021" alt="Sala com iluminação acolhedora, sensor e caixa de som inteligente" width="1024" height="683" fetchpriority="high"><span class="preview-caption"><span>Comece com uma luz ou um sensor</span><strong>Mais conforto no dia a dia ↗</strong></span></a>
 </div></section>
 <nav class="explore-nav wrap" aria-label="Nesta página"><a href="#casa-inteligente">O básico</a><a href="#casa-interativa">Experimente</a><a href="#plataformas">Plataformas</a><a href="#hardware-haos">Hardware</a><a href="#primeiros-passos">HAOS</a><a href="#zigbee-inicio">Zigbee</a><a href="#primeira-automacao">Automação</a><a href="#minha-instalacao">Minha instalação</a></nav>
+<nav class="explore-nav wrap" aria-label="Guias de projetos"><a href="/esphome-exemplos/">Exemplos de ESPHome</a><a href="/rede-wifi/">Wi-Fi para dispositivos</a><a href="/home-assistant/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="home-assistant" src="/static/img/brands/home-assistant.svg?v=53c14d37" width="32" height="32" alt="" decoding="async"></span>Home Assistant</a></nav>
 <section class="wrap section home-installation" id="minha-instalacao" aria-labelledby="installation-title">
   <img src="/static/img/casa-do-autor/sala-vista-geral.jpg?v=20261021" alt="Minha sala com iluminação no painel da TV, piano e área de jantar." width="1280" height="960" loading="lazy" decoding="async">
   <div><p class="eyebrow">Na minha casa</p><h2 id="installation-title">Minha instalação, por dentro.</h2><p>Conheça os equipamentos que uso em casa: Home Assistant OS no mini-PC, iluminação WLED e Philips Hue, Alexa, Apple HomeKit e uma tela ESP32-S3 com ESPHome. Fotos próprias e detalhes do que já está instalado.</p><a class="btn btn-primary" href="/minha-instalacao/">Conhecer minha instalação →</a></div>

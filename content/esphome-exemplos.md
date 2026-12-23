@@ -8,9 +8,9 @@ category: DIY & firmware
 icon: chip
 order: 106
 featured: false
-reading: 6 exemplos
+reading: 9 exemplos
 date: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [ESPHome, ESP32, YAML, Exemplos, Thread]
 ---
 
@@ -20,6 +20,7 @@ Novo no ESPHome? Comece pelo artigo [Sensores com ESPHome e ESP32](/esphome-esp3
 
 ## Índice
 
+- [Sinal Wi-Fi e tempo ligado](#wifi-uptime)
 - [Bluetooth Proxy (ATOM-S3)](#exemplo-bt-proxy)
 - [Receptor de infravermelho (IR)](#exemplo-ir)
 - [Dispositivo Thread (NanoC6)](#exemplo-thread)
@@ -28,6 +29,23 @@ Novo no ESPHome? Comece pelo artigo [Sensores com ESPHome e ESP32](/esphome-esp3
 - [Painel de parede 7" para a casa toda (Waveshare 7B)](#exemplo-painel7b)
 - [Assistente de voz com tela (AtomS3R + Echo Base)](#exemplo-voz)
 - [Leitor RFID/NFC com tela (AtomS3R + RFID 2)](#exemplo-rfid)
+
+## Sinal Wi-Fi e tempo ligado {#wifi-uptime}
+
+Acrescente estas duas entradas à lista de sensores de um ESP32 que já usa Wi-Fi e a API do Home Assistant. Mantenha uma única chave `sensor:`.
+
+```yaml
+sensor:
+  - platform: wifi_signal
+    name: "WiFi RSSI"
+    update_interval: 60s
+  - platform: uptime
+    name: "Uptime"
+    update_interval: 60s
+
+```
+
+Após um minuto, consulte as duas entidades no [Home Assistant](/home-assistant/). Compare o RSSI em dois locais. Quanto mais perto de zero, mais forte o sinal. Se a contagem de tempo recomeçar, a placa reiniciou. Veja como [preparar a rede Wi-Fi](/rede-wifi/). Configuração validada no ESPHome 2026.12.2, sem teste físico.
 
 ## Exemplo pronto: Bluetooth Proxy com ATOM-S3 {#exemplo-bt-proxy}
 

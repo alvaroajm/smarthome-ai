@@ -55,6 +55,12 @@
     gtag('js', new Date());
     gtag('config', 'G-5LHWWRMJW0');
     gtag('config', 'AW-18463774874');
+    document.addEventListener('click', function(e) {
+      const a = e.target.closest('main a[href]');
+      if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant)\/$/.test(a.pathname))
+        gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
+    });
   </script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SmartHome-AI","alternateName":"SmartHome-AI — Inteligência para o seu lar","url":"https://smarthome-ai.com/","inLanguage":"pt-BR","description":"Casa inteligente para iniciantes: entenda as plataformas, instale o Home Assistant OS e conecte luzes e sensores com Zigbee, ZBT-2 e ZHA. Passo a passo pelas telas.","publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Prepare a rede da casa","description":"Prepare a rede da casa para automação: canais de 2,4 GHz sem brigar com o Zigbee, IP reservado, mDNS, VLAN para IoT e diagnóstico de quedas.","inLanguage":"pt-BR","mainEntityOfPage":{"@type":"WebPage","@id":"https://smarthome-ai.com/rede-wifi/"},"author":{"@type":"Person","name":"Álvaro Menezes","url":"https://smarthome-ai.com/sobre/","sameAs":["https://github.com/alvaroajm"]},"publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}},"image":"https://smarthome-ai.com/static/img/og-smarthome-ai.jpg","isAccessibleForFree":true,"datePublished":"2026-09-21","dateModified":"2026-09-21","keywords":"Wi-Fi, VLAN, Rede, Segurança, VPN","articleSection":"Rede"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://smarthome-ai.com/"},{"@type":"ListItem","position":2,"name":"Todos os guias","item":"https://smarthome-ai.com/artigos/"},{"@type":"ListItem","position":3,"name":"Prepare a rede da casa","item":"https://smarthome-ai.com/rede-wifi/"}]}</script><meta property="article:published_time" content="2026-09-21"><meta property="article:modified_time" content="2026-09-21">
 </head>
 <body class="article"
@@ -226,7 +232,14 @@ essenciais, enviar notificação e se desligar com segurança antes que a bateri
         <ul class="tags"><li>Wi-Fi</li><li>VLAN</li><li>Rede</li><li>Segurança</li><li>VPN</li></ul>
       </div>
     </div>
-<section class="related"><h2>Continue por aqui</h2><div class="cards"><a class="card" href="/aprofundamento/">
+<section class="related"><h2>Continue por aqui</h2><div class="cards"><a class="card" href="/esphome-exemplos/">
+        <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4m4-4v4m-4 10v4m4-4v4M3 10h4m-4 4h4m10-4h4m-4 4h4"/></svg></span>
+        <span class="card-tag">DIY &amp; firmware</span>
+        <h3>Exemplos prontos de ESPHome</h3>
+        <p>Configurações completas de ESPHome prontas para copiar — Bluetooth Proxy, receptor de IR, dispositivos Thread e telas — para o seu Home Assistant.</p>
+        <span class="card-go">Ler o guia <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="/aprofundamento/">
         <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M6 17h13"/></svg></span>
         <span class="card-tag">Aprofundamento</span>
         <h3>Aprofundamento: para depois do básico</h3>
@@ -238,13 +251,6 @@ essenciais, enviar notificação e se desligar com segurança antes que a bateri
         <span class="card-tag">Aprofundamento</span>
         <h3>Zigbee2MQTT ou ZHA: quando considerar a mudança</h3>
         <p>ZHA e Zigbee2MQTT comparados ponto a ponto, os sinais de que vale migrar, como conferir seu modelo no catálogo e como planejar a troca sem perder a rede.</p>
-        <span class="card-go">Ler o guia <span aria-hidden="true">→</span></span>
-      </a>
-      <a class="card" href="/zigbee2mqtt-desconectando/">
-        <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M6 17h13"/></svg></span>
-        <span class="card-tag">Diagnóstico</span>
-        <h3>Zigbee2MQTT desconectando: como encontrar a causa</h3>
-        <p>Diferencie falhas de MQTT, coordenador e dispositivos Zigbee. Um roteiro de diagnóstico antes de resetar ou parear sua rede novamente.</p>
         <span class="card-go">Ler o guia <span aria-hidden="true">→</span></span>
       </a></div></section>
     <nav class="pager">

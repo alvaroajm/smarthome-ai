@@ -56,6 +56,12 @@
     gtag('js', new Date());
     gtag('config', 'G-5LHWWRMJW0');
     gtag('config', 'AW-18463774874');
+    document.addEventListener('click', function(e) {
+      const a = e.target.closest('main a[href]');
+      if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant)\/$/.test(a.pathname))
+        gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
+    });
   </script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SmartHome-AI","alternateName":"SmartHome-AI — Intelligence for your home","url":"https://smarthome-ai.com/en/","inLanguage":"en","description":"Smart homes for beginners: compare platforms, set up Home Assistant OS and connect lights and sensors with Zigbee, ZBT-2 and ZHA. Visual steps, no code.","publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}}}</script>
 </head>
 <body class="listing"
@@ -313,7 +319,7 @@
           <span class="post-body">
             <span class="post-title">ESPHome examples</span>
             <span class="post-desc">Complete, ready-to-copy ESPHome configurations — a Bluetooth Proxy, an IR receiver, Thread devices and displays — for your Home Assistant.</span>
-            <span class="post-meta">DIY &amp; firmware · 6 examples</span>
+            <span class="post-meta">DIY &amp; firmware · 9 examples</span>
           </span>
         </a>
       </li>

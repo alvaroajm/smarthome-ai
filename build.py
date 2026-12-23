@@ -694,6 +694,13 @@ def gtag_snippet() -> str:
         f'\n    function gtag(){{dataLayer.push(arguments);}}'
         f"\n    gtag('js', new Date());"
         f'\n    {config_lines}'
+        r'''
+    document.addEventListener('click', function(e) {
+      const a = e.target.closest('main a[href]');
+      if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant)\/$/.test(a.pathname))
+        gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
+    });'''
         f'\n  </script>'
     )
 
@@ -764,7 +771,15 @@ def related_html(lang: str, page: Page, pool: list[Page]) -> str:
     pool = [p for p in pool if p.level == page.level]
     same = [p for p in pool if p is not page and p.category == page.category]
     rest = [p for p in pool if p is not page and p not in same]
-    picked = (same + rest)[:3]
+    priority = {
+        "esphome-exemplos": ["rede-wifi", "home-assistant", "esphome-esp32"],
+        "esphome-examples": ["esphome-esp32", "home-assistant"],
+        "rede-wifi": ["esphome-exemplos", "home-assistant"],
+        "home-assistant": ["esphome-examples" if lang == "en" else "esphome-exemplos", "rede-wifi"],
+        "esphome-esp32": ["esphome-examples" if lang == "en" else "esphome-exemplos", "rede-wifi"],
+    }.get(page.slug, [])
+    ranked = [p for slug in priority for p in pool if p.slug == slug and p.lang == lang]
+    picked = (ranked + [p for p in same + rest if p not in ranked])[:3]
     if not picked:
         return ""
     cards = "\n      ".join(card_html(p, ui, lang == "en" and p.lang != lang) for p in picked)
@@ -876,7 +891,7 @@ def build_home(lang: str, own: list[Page], foreign: list[Page], alts_for) -> Non
         body = localize_links(body, own)
     url = "/" + cfg["prefix"]
     home_title = ("Casa inteligente com Home Assistant, do zero" if lang == "pt"
-                  else "Smart home with Home Assistant, from scratch")
+                  else "Smart Home AI | Home Assistant and ESPHome guides")
     ctx = base_context(lang, home_title, cfg["description"], url,
                        alts_for("home", url), body, "home")
     write(out_path(url), render(tpl_base, ctx))
