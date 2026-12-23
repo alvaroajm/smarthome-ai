@@ -32,13 +32,13 @@ My commitment is to **explain the why before the how**, with guidance for beginn
 
 - [Home Assistant](/en/home-assistant/) — the platform
 - [ESPHome and ESP32 (PT)](/esphome-esp32/) — devices you build yourself
-- [Zigbee and ZHA](/en/zigbee/), [Zigbee2MQTT (PT)](/zigbee2mqtt/) and the [ZBT-1 / ZBT-2 dongles](/en/zbt-dongles/)
-- [Matter and Thread (PT)](/matter-thread/) — the standard that crosses ecosystems
-- [MQTT (PT)](/mqtt/) — the postal service of the smart home
+- [Zigbee and ZHA](/en/zigbee/), [Zigbee2MQTT](/en/zigbee2mqtt/) and the [ZBT-1 / ZBT-2 dongles](/en/zbt-dongles/)
+- [Matter and Thread](/en/matter-thread/) — the standard that crosses ecosystems
+- [MQTT](/en/mqtt/) — the postal service of the smart home
 - [Apple HomeKit (PT)](/apple-homekit/) — iPhone, Siri and Apple TV
 - [Scrypted, Frigate and cameras (PT)](/scrypted/) and [AI cameras (PT)](/cameras-ia/)
 - [Claude and MCP (PT)](/claude-mcp/) and [OpenClaw (PT)](/openclaw/) — AI at home
-- [Hardware (PT)](/hardware/), [networking (PT)](/rede-wifi/) and [CasaOS / umbrelOS (PT)](/casaos-umbrel/)
+- [Hardware](/en/hardware/), [networking (PT)](/rede-wifi/) and [CasaOS / umbrelOS (PT)](/casaos-umbrel/)
 
 ## About the language
 

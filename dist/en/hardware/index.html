@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choosing a Home Assistant hub: Green, Raspberry Pi or mini PC · SmartHome-AI</title>
+  <meta name="description" content="Compare three ways to run Home Assistant OS and budget for storage, radios, power and maintenance.">
+  <meta name="author" content="Álvaro Menezes">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#f8f8f1">
+  <link rel="canonical" href="https://smarthome-ai.com/en/hardware/">
+  <link rel="alternate" hreflang="pt" href="https://smarthome-ai.com/hardware/">
+  <link rel="alternate" hreflang="en" href="https://smarthome-ai.com/en/hardware/">
+  <link rel="alternate" hreflang="x-default" href="https://smarthome-ai.com/hardware/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SmartHome-AI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Choosing a Home Assistant hub: Green, Raspberry Pi or mini PC · SmartHome-AI">
+  <meta property="og:description" content="Compare three ways to run Home Assistant OS and budget for storage, radios, power and maintenance.">
+  <meta property="og:url" content="https://smarthome-ai.com/en/hardware/">
+  <meta property="og:image" content="https://smarthome-ai.com/static/img/og-smarthome-ai.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SmartHome-AI — Intelligence for your home">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Choosing a Home Assistant hub: Green, Raspberry Pi or mini PC · SmartHome-AI">
+  <meta name="twitter:description" content="Compare three ways to run Home Assistant OS and budget for storage, radios, power and maintenance.">
+  <meta name="twitter:image" content="https://smarthome-ai.com/static/img/og-smarthome-ai.jpg">
+  <meta name="twitter:image:alt" content="SmartHome-AI — Intelligence for your home">
+
+  <link rel="icon" href="/static/img/favicon-sa.ico?v=42f648b8" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/static/img/favicon-sa-32.png?v=a641890e" type="image/png" sizes="32x32">
+  <link rel="icon" href="/static/img/favicon-sa-192.png?v=bd4f5944" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/static/img/apple-touch-icon-sa.png?v=1ca56a26" sizes="180x180">
+  <link rel="preload" href="/static/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/newsreader-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/style.css?v=43b1fe82">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('sha-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633113806110595" crossorigin="anonymous"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5LHWWRMJW0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5LHWWRMJW0');
+    gtag('config', 'AW-18463774874');
+    document.addEventListener('click', function(e) {
+      const a = e.target.closest('main a[href]');
+      if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant|instalar-haos|install-haos)\/$/.test(a.pathname))
+        gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
+    });
+  </script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SmartHome-AI","alternateName":"SmartHome-AI — Intelligence for your home","url":"https://smarthome-ai.com/en/","inLanguage":"en","description":"Smart homes for beginners: compare platforms, set up Home Assistant OS and connect lights and sensors with Zigbee, ZBT-2 and ZHA. Visual steps, no code.","publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Choosing a Home Assistant hub: Green, Raspberry Pi or mini PC","description":"Compare three ways to run Home Assistant OS and budget for storage, radios, power and maintenance.","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://smarthome-ai.com/en/hardware/"},"author":{"@type":"Person","name":"Álvaro Menezes","url":"https://smarthome-ai.com/sobre/","sameAs":["https://github.com/alvaroajm"]},"publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}},"image":"https://smarthome-ai.com/static/img/og-smarthome-ai.jpg","isAccessibleForFree":true,"@id":"https://smarthome-ai.com/en/hardware/#article","url":"https://smarthome-ai.com/en/hardware/","wordCount":279,"isPartOf":{"@type":"WebSite","name":"SmartHome-AI","url":"https://smarthome-ai.com/en/"},"hasPart":[{"@type":"WebPageElement","name":"Compare complete systems","url":"https://smarthome-ai.com/en/hardware/#compare-complete-systems"},{"@type":"WebPageElement","name":"Pick a location before buying radios","url":"https://smarthome-ai.com/en/hardware/#pick-a-location-before-buying-radios"},{"@type":"WebPageElement","name":"Plan for a failed drive","url":"https://smarthome-ai.com/en/hardware/#plan-for-a-failed-drive"}],"translationOfWork":{"@type":"TechArticle","@id":"https://smarthome-ai.com/hardware/#article","inLanguage":"pt-BR"},"datePublished":"2026-12-23","dateModified":"2026-12-23","keywords":"Hardware, Raspberry Pi, Home Assistant","articleSection":"Further learning"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://smarthome-ai.com/en/"},{"@type":"ListItem","position":2,"name":"All guides","item":"https://smarthome-ai.com/en/guides/"},{"@type":"ListItem","position":3,"name":"Choosing a Home Assistant hub: Green, Raspberry Pi or mini PC","item":"https://smarthome-ai.com/en/hardware/"}]}</script><meta property="article:published_time" content="2026-12-23"><meta property="article:modified_time" content="2026-12-23">
+</head>
+<body class="article"
+      data-lang="en"
+      data-intl="en-US"
+      data-search-index="/en/search-index.json"
+      data-search-empty="Type to search the guides."
+      data-search-none="Nothing found. Try “zigbee”, “ZHA” or “matter”."
+      data-search-suggest="Popular guides">
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <p class="clock" id="clock" data-intl="en-US" aria-label="Date and time in Fortaleza">&nbsp;</p>
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="/hardware/" hreflang="pt" lang="pt">PT</a>
+          <span aria-hidden="true">·</span>
+          <span class="lang-current" aria-current="true">EN</span>
+        </div>
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle light/dark theme">
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10 1.4 1.4m0-12.8-1.4 1.4m-10 10-1.4 1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/en/">
+        <img class="brand-mark" src="/static/img/logo-smarthome-ai-marca.png?v=20261021" width="44" height="44" alt="" loading="eager">
+        <span class="brand-text">
+          <strong>SmartHome<span class="accent">-AI</span></strong>
+          <small>Intelligence for your home</small>
+        </span>
+      </a>
+      <nav class="site-nav" id="menu" aria-label="Main navigation">
+        <a href="/en/">Home</a>
+        <a href="/en/guides/">Guides</a>
+        <a href="/en/esphome-examples/">Examples</a>
+        <a href="/en/#dispositivos">Devices</a>
+        <a href="/en/#recursos">Resources</a>
+        <a href="/en/start/">Start here</a>
+        <a href="/minha-instalacao/">My setup (PT)</a>
+        <a href="/en/faq/">FAQ</a>
+        <a href="/en/about/">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="search-open" aria-label="Search the site" title="Search the site (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <article class="page">
+    <nav class="crumbs" aria-label="breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/guides/">All guides</a></li><li aria-current="page">Further learning</li></ol></nav>
+    <header class="page-head">
+      <p class="eyebrow">Further learning</p>
+      <h1>Choosing a Home Assistant hub: Green, Raspberry Pi or mini PC</h1>
+      <p class="lead">Compare three ways to run Home Assistant OS and budget for storage, radios, power and maintenance.</p>
+      <p class="byline"><a href="/en/about/" rel="author">Álvaro Menezes</a> · Published: <time datetime="2026-12-23">2026-12-23</time> · 2 min read</p>
+    </header>
+    <div class="article-grid">
+      <nav class="toc" aria-label="In this guide"><p class="toc-title">In this guide</p><div class="toc">
+<ul>
+<li><a href="#compare-complete-systems">Compare complete systems</a></li>
+<li><a href="#pick-a-location-before-buying-radios">Pick a location before buying radios</a></li>
+<li><a href="#plan-for-a-failed-drive">Plan for a failed drive</a></li>
+</ul>
+</div>
+</nav>
+      <div class="prose">
+        <p>Start with the jobs your hub will run every day. A few light schedules and a dashboard require a different setup from several camera streams. Write down which services need to keep working when you restart another computer.</p>
+<h2 id="compare-complete-systems">Compare complete systems<a class="headerlink" href="#compare-complete-systems" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>A good fit when</th>
+<th>Include in the budget</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Home Assistant Green</td>
+<td>You want a dedicated hub with Home Assistant OS already installed</td>
+<td>Network connection and any additional radio adapters</td>
+</tr>
+<tr>
+<td>Raspberry Pi 5</td>
+<td>You have parts to reuse or enjoy assembling a small computer</td>
+<td>Suitable power supply, case, cooling and storage</td>
+</tr>
+<tr>
+<td>x86-64 mini PC</td>
+<td>You want more room for other services or already own compatible hardware</td>
+<td>SSD, memory, idle power use and backup storage</td>
+</tr>
+</tbody>
+</table>
+<p>A low board price can be misleading. Compare what it costs to put a working system on the shelf. For a used mini PC, check whether its storage is healthy and whether you can install the operating system you intend to use.</p>
+<h2 id="pick-a-location-before-buying-radios">Pick a location before buying radios<a class="headerlink" href="#pick-a-location-before-buying-radios" title="Permanent link">#</a></h2>
+<p>Choose a spot with Ethernet, ventilation and access to power. If the computer lives in a metal cabinet, plan where the <a href="/en/zbt-dongles/">Zigbee coordinator</a> will go. A USB extension cable can move the radio away from the enclosure and nearby USB equipment.</p>
+<h2 id="plan-for-a-failed-drive">Plan for a failed drive<a class="headerlink" href="#plan-for-a-failed-drive" title="Permanent link">#</a></h2>
+<p>Keep a backup somewhere other than the hub. Record where the backup and its recovery information live. Before moving an existing installation, check that you can retrieve both. Keep the old system available but powered down until you have tested the replacement.</p>
+<p>For a first installation, follow the <a href="/en/install-haos/">Home Assistant OS guide</a> and confirm that the dashboard works before adding radios.</p>
+<p>Source: <a class="ext" target="_blank" rel="noopener" href="https://www.home-assistant.io/installation/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="home-assistant" src="/static/img/brands/home-assistant.svg?v=53c14d37" width="32" height="32" alt="" loading="lazy" decoding="async"></span>Home Assistant installation options</a>.</p>
+        <ul class="tags"><li>Hardware</li><li>Raspberry Pi</li><li>Home Assistant</li></ul>
+      </div>
+    </div>
+<section class="related"><h2>Read next</h2><div class="cards"><a class="card" href="/en/install-haos/">
+        <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M6 17h13"/></svg></span>
+        <span class="card-tag">Guided installation</span>
+        <h3>Home Assistant OS: choose your installation</h3>
+        <p>Green, Raspberry Pi 5 or mini PC: which to choose, what to prepare, what happens on first access, what to do when the address does not open, and the next steps.</p>
+        <span class="card-go">Read the guide <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="/en/zbt-dongles/">
+        <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M6 17h13"/></svg></span>
+        <span class="card-tag">Step by step</span>
+        <h3>ZBT-2 and ZHA: connect your first device</h3>
+        <p>ZBT-1 and ZBT-2 compared, how to connect the adapter to the hub, set up ZHA through the screens and pair your first Zigbee bulb or sensor.</p>
+        <span class="card-go">Read the guide <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="/en/mqtt/">
+        <span class="card-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M6 17h13"/></svg></span>
+        <span class="card-tag">Further learning</span>
+        <h3>MQTT in Home Assistant: brokers, topics and retained messages</h3>
+        <p>Follow a sensor reading through an MQTT broker and find where a missing or stale value entered the system.</p>
+        <span class="card-go">Read the guide <span aria-hidden="true">→</span></span>
+      </a></div></section>
+    <nav class="pager">
+      <a class="pager-prev" href="/en/zigbee2mqtt/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="zigbee2mqtt" src="/static/img/brands/zigbee2mqtt.png?v=2d56cc31" width="32" height="32" alt="" loading="lazy" decoding="async"></span><span>← Previous</span><strong>ZHA or Zigbee2MQTT: how to choose for an existing network</strong></a>
+      <a class="pager-next" href="/en/esphome-esp32/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="esphome" src="/static/img/brands/esphome.svg?v=cfbe720f" width="32" height="32" alt="" loading="lazy" decoding="async"></span><span>Next →</span><strong>Sensors with ESPHome and ESP32</strong></a>
+    </nav>
+  </article>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <section class="wrap contact-card" id="contato">
+      <div class="contact-person">
+        <img class="contact-photo" src="/static/img/alvaro-retrato-20261021.jpg" width="96" height="96" alt="Álvaro Menezes" loading="lazy">
+        <div>
+          <p class="contact-name">Álvaro Menezes</p>
+          <p class="contact-cred">Independent guides on smart homes, local automation and open source.</p>
+          <div class="contact-social"><a class="social" href="https://github.com/alvaroajm" target="_blank" rel="noopener me" aria-label="GitHub" title="GitHub"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="github" src="/static/img/brands/github.svg?v=c964ca8e" width="32" height="32" alt="" loading="lazy" decoding="async"></span></a></div>
+        </div>
+      </div>
+      <div class="contact-actions">
+        <h3>Contact</h3>
+        <a class="contact-line" href="mailto:alvaroajm@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg><span>alvaroajm@gmail.com</span></a>
+        <a class="contact-line" href="/en/contact/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 14.5h4"/></svg><span>Contact me</span></a>
+      </div>
+    </section>
+
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>SmartHome<span class="accent">-AI</span></strong>
+        <p>Intelligence for your home — Independent guides on smart homes, local automation and open source.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Site">
+        <div><h3>First steps</h3><a href="/en/start/">Start here</a><a href="/en/home-assistant/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="home-assistant" src="/static/img/brands/home-assistant.svg?v=53c14d37" width="32" height="32" alt="" loading="lazy" decoding="async"></span>Home Assistant</a><a href="/en/install-haos/">Install HAOS</a></div><div><h3>Connect and automate</h3><a href="/en/zigbee/"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="home-assistant" src="/static/img/brands/home-assistant.svg?v=53c14d37" width="32" height="32" alt="" loading="lazy" decoding="async"></span>Zigbee</a><a href="/en/zbt-dongles/">ZBT-2 with ZHA</a><a href="/en/first-automation/">First automation</a></div><div><h3>After the basics</h3><a href="/apps-integracoes/">Integrations and Apps (PT)</a><a href="/aprofundamento/">Further learning (PT)</a></div><div><h3>Site</h3><a href="/en/guides/">All guides</a><a href="/en/faq/">FAQ</a><a href="/en/about/">About</a><a href="/en/contact/">Contact</a><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms of use</a></div>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 SmartHome-AI · written by Álvaro Menezes</p>
+      <p>Built with HTML, CSS, JavaScript and a static site generator in Python.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>
+  </button>
+
+  <div class="search-modal" id="search-modal" hidden>
+    <div class="search-backdrop" data-close></div>
+    <div class="search-box" role="dialog" aria-modal="true" aria-label="Search the site">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="search-input" aria-label="Search the site" placeholder="Search: light, Zigbee, installation…" autocomplete="off" spellcheck="false">
+        <button class="search-close icon-btn" type="button" data-close aria-label="Close search">×</button>
+      </div>
+      <ul class="search-results" id="search-results"></ul>
+    </div>
+  </div>
+
+  <script src="/static/js/main.js?v=ee243347" defer></script>
+</body>
+</html>

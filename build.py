@@ -257,7 +257,7 @@ FOOTER_LINKS = {
     },
     "en": {
         "f_platforms": [("Start here", "/en/start/"), ("Home Assistant", "/en/home-assistant/"), ("Install HAOS", "/en/install-haos/")],
-        "f_protocols": [("Zigbee", "/en/zigbee/"), ("ZBT-2 with ZHA", "/en/zbt-dongles/"), ("First automation (PT)", "/primeira-automacao/")],
+        "f_protocols": [("Zigbee", "/en/zigbee/"), ("ZBT-2 with ZHA", "/en/zbt-dongles/"), ("First automation", "/en/first-automation/")],
         "f_ai": [("Integrations and Apps (PT)", "/apps-integracoes/"), ("Further learning (PT)", "/aprofundamento/")],
         "f_site": [("All guides", "/en/guides/"), ("FAQ", "/en/faq/"), ("About", "/en/about/"), ("Contact", "/en/contact/"), ("Privacy", "/en/privacy/"), ("Terms of use", "/en/terms/")],
     },
@@ -608,7 +608,7 @@ def breadcrumb_ld(lang: str, page) -> dict:
     }
 
 
-def article_ld(lang: str, page) -> dict:
+def article_ld(lang: str, page, alternates: dict) -> dict:
     data = {
         "@context": "https://schema.org",
         "@type": "TechArticle",
@@ -621,6 +621,32 @@ def article_ld(lang: str, page) -> dict:
         "image": SITE["url"] + SITE["og_image"],
         "isAccessibleForFree": True,
     }
+    if page.section == "artigo":
+        url = SITE["url"] + page.url
+        data.update({
+            "@id": url + "#article",
+            "url": url,
+            "wordCount": len(page.text.split()),
+            "isPartOf": {"@type": "WebSite", "name": SITE["name"],
+                         "url": SITE["url"] + "/" + LANGS[lang]["prefix"]},
+        })
+        sections = []
+        for fragment, heading in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', page.html, re.S):
+            title = html_lib.unescape(strip_html(heading)).removesuffix("#").strip()
+            if title:
+                sections.append({"@type": "WebPageElement", "name": title,
+                                 "url": url + "#" + fragment})
+        if sections:
+            data["hasPart"] = sections
+        for code, path in alternates.items():
+            if code != lang:
+                key = "translationOfWork" if lang == "en" else "workTranslation"
+                data[key] = {"@type": "TechArticle", "@id": SITE["url"] + path + "#article",
+                             "inLanguage": LANGS[code]["html_lang"]}
+    else:
+        data["@type"] = "WebPage"
+        data.pop("mainEntityOfPage")
+        data["url"] = SITE["url"] + page.url
     if page.date:
         data["datePublished"] = str(page.date)
         data["dateModified"] = str(page.updated)
@@ -654,6 +680,7 @@ def write(path: Path, content: str) -> None:
     if path.suffix == ".html":
         content = replace_editorial_images(content, "en" if '<html lang="en"' in content else "pt")
         content = decorate_project_links(content)
+        content = re.sub(r"^[ \t]+$", "", content, flags=re.M)
     path.write_text(content, encoding="utf-8")
 
 
@@ -764,24 +791,37 @@ def breadcrumbs_html(lang: str, page: Page) -> str:
             f'</ol></nav>')
 
 
+# Translation keys group articles independently of their local slugs.
+TOPICS = [
+    ("instalacao", "casa-inteligente", "home-assistant", "primeira-automacao"),
+    ("instalar-haos", "hardware", "instalar-green", "instalar-mini-pc", "instalar-raspberry-pi-5"),
+    ("zigbee", "zbt-dongles", "matter-thread", "primeira-automacao"),
+    ("zigbee2mqtt", "zigbee2mqtt-desconectando", "mqtt", "zigbee", "zbt-dongles"),
+    ("apps-integracoes", "home-assistant", "primeira-automacao", "nabu-casa"),
+    ("esphome-examples", "esphome-esp32", "rede-wifi", "mqtt"),
+    ("scrypted", "cameras-ia", "apple-homekit", "rede-wifi"),
+    ("hardware", "casaos-umbrel", "comandos-haos", "minha-instalacao"),
+    ("claude-mcp", "openclaw", "home-assistant", "apps-integracoes"),
+    ("aprofundamento", "minha-instalacao", "zigbee2mqtt", "esphome-esp32"),
+]
+
+
 def related_html(lang: str, page: Page, pool: list[Page]) -> str:
-    if page.level == "basico":
+    if page.section != "artigo":
         return ""
     ui = LANGS[lang]["ui"]
-    pool = [p for p in pool if p.level == page.level]
-    same = [p for p in pool if p is not page and p.category == page.category]
-    rest = [p for p in pool if p is not page and p not in same]
-    priority = {
-        "esphome-exemplos": ["rede-wifi", "home-assistant", "esphome-esp32"],
-        "esphome-examples": ["esphome-esp32", "home-assistant"],
-        "rede-wifi": ["esphome-exemplos", "home-assistant"],
-        "esphome-esp32": ["esphome-examples" if lang == "en" else "esphome-exemplos", "rede-wifi"],
-    }.get(page.slug, [])
-    ranked = [p for slug in priority for p in pool if p.slug == slug and p.lang == lang]
-    picked = (ranked + [p for p in same + rest if p not in ranked])[:3]
+    topics = {key for group in TOPICS if page.key in group for key in group}
+    candidates = [p for p in pool if p.lang == lang and p.key != page.key]
+
+    def relevance(p):
+        return (p.key in topics, p.url in page.html, p.level == page.level,
+                len(set(p.tags).intersection(page.tags)), p.category == page.category,
+                -abs(p.order - page.order))
+
+    picked = sorted(candidates, key=relevance, reverse=True)[:3]
     if not picked:
         return ""
-    cards = "\n      ".join(card_html(p, ui, lang == "en" and p.lang != lang) for p in picked)
+    cards = "\n      ".join(card_html(p, ui) for p in picked)
     return (f'<section class="related"><h2>{ui["related"]}</h2>'
             f'<div class="cards">{cards}</div></section>')
 
@@ -834,7 +874,7 @@ def build_articles(lang: str, pages: list[Page], alts_for, pool: list[Page] | No
             "crumbs": breadcrumbs_html(lang, page),
             "related": related_html(lang, page, [p for p in pool if p.section == "artigo"]),
         })
-        extra = jsonld(article_ld(lang, page)) + jsonld(breadcrumb_ld(lang, page))
+        extra = jsonld(article_ld(lang, page, alts_for(page.key, page.url))) + jsonld(breadcrumb_ld(lang, page))
         if page.slug == "faq":
             faq = faq_ld(page)
             if faq:

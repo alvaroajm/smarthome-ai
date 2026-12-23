@@ -61,7 +61,7 @@ Think of three questions: **when does it happen, under which conditions, and wha
 
 A **scene** stores desired states, such as the lights and curtains for the movie. An **automation** decides when to apply those states. You can create both through the screens. **Blueprints** are reusable templates for certain automations: pick a trusted one and fill in the devices it asks for.
 
-[Create your first automation without code](/primeira-automacao/) (in Portuguese).
+[Create your first automation without code](/en/first-automation/).
 
 ## Alexa, Google Nest and Assist: you can talk
 

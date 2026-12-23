@@ -71,8 +71,8 @@ Thread is also a low-power network and can form a mesh. It is used by many Matte
 
 It is useful for devices shared between ecosystems. The downside, for a beginner, is one more requirement to check. Zigbee and Thread are different networks; a Zigbee sensor cannot join Thread.
 
-First, [understand what Matter is](/matter-thread/) (in Portuguese). Then [set up ZBT-2 + ZHA through the screens](/en/zbt-dongles/).
+First, [understand what Matter is](/en/matter-thread/). Then [set up ZBT-2 + ZHA through the screens](/en/zbt-dongles/).
 
-There is an alternative, **Zigbee2MQTT**, covered in [further learning](/zigbee2mqtt/) (in Portuguese). It is not needed on this path.
+There is an alternative, **Zigbee2MQTT**, covered in [further learning](/en/zigbee2mqtt/). It is not needed on this path.
 
 Sources: [ZHA](https://www.home-assistant.io/integrations/zha/), [ZBT-2](https://www.home-assistant.io/connect/zbt-2/) and [Thread](https://www.home-assistant.io/integrations/thread/).

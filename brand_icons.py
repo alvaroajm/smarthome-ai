@@ -75,7 +75,7 @@ def brand_image(key: str) -> str:
     digest = md5((BRAND_DIR / filename).read_bytes()).hexdigest()[:8]
     return (f'<img class="project-logo" data-project="{key}" '
             f'src="/static/img/brands/{filename}?v={digest}" '
-            'width="32" height="32" alt="" decoding="async">')
+            'width="32" height="32" alt="" loading="lazy" decoding="async">')
 
 
 def project_icons(*keys: str) -> str:

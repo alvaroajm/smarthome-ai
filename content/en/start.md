@@ -23,7 +23,7 @@ Home Assistant interface, and the [English homepage](/en/#casa-inteligente) intr
 
 | Item | What it does | Where to choose |
 |---|---|---|
-| **A hub running Home Assistant OS** | Runs Home Assistant 24/7. A Home Assistant Green, a Raspberry Pi 5 or a mini PC. | [Choose your hub (PT)](/hardware/) |
+| **A hub running Home Assistant OS** | Runs Home Assistant 24/7. A Home Assistant Green, a Raspberry Pi 5 or a mini PC. | [Choose your hub](/en/hardware/) |
 | **A Zigbee adapter (ZBT-2)** | Creates your Zigbee network and talks to lights and sensors. | [ZBT-1 vs ZBT-2](/en/zbt-dongles/) |
 | **One Zigbee bulb or switch** | Your first device. Pick a model listed as supported by ZHA. | [Zigbee basics](/en/zigbee/) |
 | **An Ethernet cable** | The hub should be wired to the router, not on Wi-Fi. | — |
@@ -50,11 +50,11 @@ shopping.
    You end up at `http://homeassistant.local:8123`, with an account and an empty dashboard.
 4. [Understand Zigbee](/en/zigbee/) — 10 minutes. Coordinator, routers and end devices, and why mains-
    powered bulbs strengthen the mesh.
-5. [Thread and Matter, briefly (PT)](/matter-thread/) — 10 minutes. Enough to read a box in the shop and
+5. [Thread and Matter, briefly](/en/matter-thread/) — 10 minutes. Enough to read a box in the shop and
    avoid buying what your network cannot serve yet.
 6. [Connect ZBT-2 and set up ZHA](/en/zbt-dongles/) — 20 minutes. The bulb shows up on the dashboard
    and turns on from your phone.
-7. [Create your first automation (PT)](/primeira-automacao/) — 20 minutes. The light turns on at sunset,
+7. [Create your first automation](/en/first-automation/) — 20 minutes. The light turns on at sunset,
    with menus only.
 
 ## Mistakes that slow beginners down

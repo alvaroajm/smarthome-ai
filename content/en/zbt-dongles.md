@@ -85,7 +85,7 @@ Open the device and use the light control. If it is a contact sensor, open and c
 | Symptom | Most likely cause | What to do |
 |---|---|---|
 | The bulb does not appear while pairing | Still paired to another hub (Hue bridge, Tuya app) or the reset was not completed | Factory-reset it per the manual and try again within 3 m of the adapter |
-| Pairs, but shows as "unknown" with few functions | Model without full ZHA support | Look up the exact model in the community; see [Zigbee2MQTT or ZHA](/zigbee2mqtt/) (PT) |
+| Pairs, but shows as "unknown" with few functions | Model without full ZHA support | Look up the exact model in the community; see [Zigbee2MQTT or ZHA](/en/zigbee2mqtt/) (PT) |
 | A battery sensor disappears after a few days | Paired far from the router it uses, or no routers along the way | Pair it again in its final place; add a Zigbee bulb or plug in that room |
 | Several devices drop at once | Interference: adapter next to USB 3.0, an external SSD or the Wi-Fi router | USB extension, USB 2.0 port, move away from the router |
 | Bulb "unavailable" | Someone switched off the ordinary wall switch | Leave the switch on or replace it with a Zigbee switch |
@@ -95,8 +95,8 @@ Open the device and use the light control. If it is a contact sensor, open and c
 
 ZHA makes automatic backups of the network (keys, channel and coordinator identity) and includes them in the Home Assistant backup. That lets you replace the adapter with another of the same type, or restore the hub on new hardware, without pairing everything again. Once the first bulb works, make a full backup under **Settings → System → Backups** and keep a copy outside the hub.
 
-[Now create an automation in the visual editor](/primeira-automacao/) (in Portuguese).
+[Now create an automation in the visual editor](/en/first-automation/).
 
-Already using a ZBT-1? You do not need to replace it just to follow this guide. Zigbee2MQTT is an alternative covered in [further learning](/zigbee2mqtt/) (in Portuguese).
+Already using a ZBT-1? You do not need to replace it just to follow this guide. Zigbee2MQTT is an alternative covered in [further learning](/en/zigbee2mqtt/).
 
 Sources: [official ZBT-2 wizard](https://support.nabucasa.com/hc/en-us/articles/29400591254301) and [ZHA](https://www.home-assistant.io/integrations/zha/).

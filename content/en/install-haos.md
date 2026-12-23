@@ -83,6 +83,6 @@ The Green comes ready. On the Pi and the mini PC, writing the image erases the c
 
 Home Assistant OS includes the **Supervisor**, which manages updates, backups and the **App store** (Mosquitto, ESPHome, Matter Server, Studio Code Server and others). Other installation methods, such as Container or a virtual machine, exist and are described in [Further learning](/aprofundamento/) (in Portuguese), but they hand that maintenance over to you. For a first home, HAOS is the path with the least friction.
 
-After installing, [understand the Zigbee network](/en/zigbee/) and [create your first automation](/primeira-automacao/) (in Portuguese).
+After installing, [understand the Zigbee network](/en/zigbee/) and [create your first automation](/en/first-automation/).
 
 Sources: [official installation](https://www.home-assistant.io/installation/), [onboarding](https://www.home-assistant.io/getting-started/onboarding/) and [Home Assistant Green](https://www.home-assistant.io/green/).

@@ -164,7 +164,7 @@ It is a messaging protocol using an intermediary server called a broker. Z2M nee
 
 Plan it as a network migration and check the procedure for the versions and adapters involved. Do not assume one solution accepts the other's backup. Preserve backups before changing the coordinator.
 
-Sources: [ZHA](https://www.home-assistant.io/integrations/zha/), [starting with Z2M](https://www.zigbee2mqtt.io/guide/getting-started/), [Z2M adapters](https://www.zigbee2mqtt.io/guide/adapters/) and [MQTT](https://www.home-assistant.io/integrations/mqtt/). Read [when to consider Z2M (PT)](/zigbee2mqtt/) and [connection troubleshooting (PT)](/zigbee2mqtt-desconectando/).
+Sources: [ZHA](https://www.home-assistant.io/integrations/zha/), [starting with Z2M](https://www.zigbee2mqtt.io/guide/getting-started/), [Z2M adapters](https://www.zigbee2mqtt.io/guide/adapters/) and [MQTT](https://www.home-assistant.io/integrations/mqtt/). Read [when to consider Z2M](/en/zigbee2mqtt/) and [connection troubleshooting (PT)](/zigbee2mqtt-desconectando/).
 
 ## Thread and Matter
 
@@ -204,7 +204,7 @@ With compatible devices and platforms, yes, using multi-admin. For an existing d
 
 It needs working IPv6 on your local network, not an IPv6 internet connection. Multicast and mDNS also matter. Guest networks, client isolation and incorrectly configured VLANs can block discovery and communication.
 
-Sources: [Thread](https://www.home-assistant.io/integrations/thread/), [Matter](https://www.home-assistant.io/integrations/matter/), [ZBT-2](https://www.home-assistant.io/connect/zbt-2/) and [Apple TV models and specifications](https://support.apple.com/en-us/101605). Continue with [Thread and Matter explained (PT)](/matter-thread/).
+Sources: [Thread](https://www.home-assistant.io/integrations/thread/), [Matter](https://www.home-assistant.io/integrations/matter/), [ZBT-2](https://www.home-assistant.io/connect/zbt-2/) and [Apple TV models and specifications](https://support.apple.com/en-us/101605). Continue with [Thread and Matter explained](/en/matter-thread/).
 
 ## Integrations, Apps, HACS and ESPHome
 

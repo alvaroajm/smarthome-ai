@@ -61,7 +61,7 @@ The platforms are not mutually exclusive. In [my home](/minha-instalacao/) (page
 
 Good automations solve a real annoyance and are easy to switch off if they get in the way. Five examples that work for most homes, from easiest to hardest:
 
-1. **A light at dusk.** A living-room or entrance lamp turns on at sunset and off at a fixed time. It is the [first automation](/primeira-automacao/) of this path.
+1. **A light at dusk.** A living-room or entrance lamp turns on at sunset and off at a fixed time. It is the [first automation](/en/first-automation/) of this path.
 2. **A hallway light on motion.** A presence sensor turns on a dim light in the small hours and off two minutes after the last movement.
 3. **Door-left-open alert.** A contact sensor on the fridge or the gate sends a phone notification if it stays open for more than five minutes.
 4. **Everything off when leaving.** When the last family phone leaves the house, selected lights and plugs switch off.
@@ -71,7 +71,7 @@ Locks, heaters and gates deserve to wait, with the safeguards described in the [
 
 ## How much does it cost to start
 
-A hub, a Zigbee adapter and one bulb are enough to learn everything this path teaches. The guide [Choose your hub](/hardware/) (in Portuguese) compares prices and models; the [Zigbee](/en/zigbee/) guide explains why a mains-powered bulb is worth more than a battery sensor at the beginning. The most expensive mistake is not choosing the wrong hub: it is buying ten cloud devices in a promotional kit before knowing what the house needs.
+A hub, a Zigbee adapter and one bulb are enough to learn everything this path teaches. The guide [Choose your hub](/en/hardware/) compares prices and models; the [Zigbee](/en/zigbee/) guide explains why a mains-powered bulb is worth more than a battery sensor at the beginning. The most expensive mistake is not choosing the wrong hub: it is buying ten cloud devices in a promotional kit before knowing what the house needs.
 
 ## Minimum vocabulary
 
