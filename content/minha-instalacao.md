@@ -17,7 +17,7 @@ Esta é a instalação que montei na minha casa. Reuni aqui minhas fotografias, 
 
 ## A sala e as formas de controle
 
-Aciono as luzes pelo **Home Assistant**, pelo **aplicativo Casa da Apple** e por **voz pela Alexa**. Uma tomada Zemismart instalada na sala controla luzes desse ambiente. Há também interruptores Zemismart Zigbee e luzes Philips Hue Zigbee na casa, com Hue na sala e na suíte master.
+Aciono as luzes pelo **Home Assistant**, pelo **aplicativo Casa da Apple** e por **voz pela Alexa**. Uma tomada Zemismart instalada na sala controla luzes desse ambiente. Há também interruptores Zemismart Zigbee e luzes Philips Hue na casa, na sala e na suíte master.
 
 As **tiras de LED são controladas pelo WLED via Wi-Fi**. A foto mostra a iluminação azul na sala; ela não é uma medição de brilho nem uma comparação antes e depois.
 
@@ -75,7 +75,7 @@ Um **robô aspirador Roborock** e sua base ficam na sala.
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/roborock.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Robô aspirador Roborock junto à base, instalado na sala."><img src="/static/img/casa-do-autor/roborock.jpg" alt="Robô aspirador Roborock junto à base, instalado na sala." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Robô aspirador Roborock junto à base, instalado na sala. Foto da minha instalação.</figcaption></figure>
 
-Também uso um **hub Philips Hue**.
+As luzes Philips Hue da sala e da suíte master ficam ligadas ao **hub da Philips**, separadas da rede Zigbee que controlo pelo Zigbee2MQTT.
 
 ## Câmeras: equipamentos e caminho das imagens
 

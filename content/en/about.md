@@ -87,7 +87,7 @@ I also run AI-generated video projects that are not directly related to smart ho
 
 ## Equipment used at home
 
-I use **Home Assistant OS on a mini-PC with a Ryzen 7 processor**, **Zemismart Zigbee smart switches** and **Philips Hue Zigbee lights**.
+I use **Home Assistant OS on a mini-PC with a Ryzen 7 processor**, **Zemismart Zigbee smart switches** and **Philips Hue lights** connected to the **Philips Hue Bridge**.
 
 I control my Zigbee network from **Home Assistant** through **Zigbee2MQTT**, with the **ZBT-2 from Nabu Casa** as the coordinator.
 
@@ -111,7 +111,7 @@ I use **Tapo TC70**, **Intelbras iM4** and an **Intelbras DVR**. In my home, vid
 
 ## Installation record
 
-See the [installation photo report (in Portuguese)](/minha-instalacao/), including the mini-PC, Mac mini M4, ESP32-S3 display configured with ESPHome, Apple TV and Roborock robot vacuum. The setup also includes a Philips Hue hub.
+See the [installation photo report (in Portuguese)](/minha-instalacao/), including the mini-PC, Mac mini M4, ESP32-S3 display configured with ESPHome, Apple TV and Roborock robot vacuum.
 
 <div class="lesson-split" markdown="0">
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/central-home-assistant.jpg" target="_blank" rel="noopener" aria-label="Enlarge photo: My Home Assistant hub"><img src="/static/img/casa-do-autor/central-home-assistant.jpg" alt="My Home Assistant hub" width="960" height="1280" loading="lazy" decoding="async"></a><figcaption><strong>My Home Assistant hub</strong> The HAOS mini-PC and Mac mini M4 are separate computers.</figcaption></figure>

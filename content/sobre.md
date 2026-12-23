@@ -84,7 +84,7 @@ Também mantenho projetos de vídeo gerados com IA, sem relação direta com cas
 
 ## Equipamentos usados em casa
 
-Uso **Home Assistant OS em um mini-PC com processador Ryzen 7**, **interruptores inteligentes Zemismart Zigbee** e **luzes Philips Hue Zigbee**.
+Uso **Home Assistant OS em um mini-PC com processador Ryzen 7**, **interruptores inteligentes Zemismart Zigbee** e **luzes Philips Hue**, ligadas ao **hub da Philips**.
 
 Controlo minha rede Zigbee pelo **Home Assistant**, por meio do **Zigbee2MQTT**, com o **ZBT-2 da Nabu Casa** como coordenador.
 
@@ -108,7 +108,7 @@ Uso **Tapo TC70**, **Intelbras iM4** e um **DVR Intelbras**. Na minha casa, as i
 
 ## Registro da instalação
 
-Veja [minha instalação em detalhes](/minha-instalacao/), com fotos do mini-PC, Mac mini M4, tela ESP32-S3 configurada pelo ESPHome, Apple TV e robô aspirador Roborock. O conjunto também inclui um hub Philips Hue.
+Veja [minha instalação em detalhes](/minha-instalacao/), com fotos do mini-PC, Mac mini M4, tela ESP32-S3 configurada pelo ESPHome, Apple TV e robô aspirador Roborock.
 
 <div class="lesson-split" markdown="0">
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/central-home-assistant.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Minha central com Home Assistant"><img src="/static/img/casa-do-autor/central-home-assistant.jpg" alt="Minha central com Home Assistant" width="960" height="1280" loading="lazy" decoding="async"></a><figcaption><strong>Minha central com Home Assistant</strong> O mini-PC com HAOS e o Mac mini M4 são computadores distintos.</figcaption></figure>
