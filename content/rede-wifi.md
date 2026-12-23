@@ -1,6 +1,6 @@
 ---
 level: avancado
-title: Prepare a rede da casa
+title: Wi-Fi para casa inteligente com Home Assistant e Zigbee
 slug: rede-wifi
 description: Prepare a rede da casa para automação: canais de 2,4 GHz sem brigar com o Zigbee, IP reservado, mDNS, VLAN para IoT e diagnóstico de quedas.
 category: Rede
@@ -9,11 +9,14 @@ order: 116
 featured: true
 reading: 9 min de leitura
 date: 2026-09-21
+updated: 2026-12-23
 tags: [Wi-Fi, VLAN, Rede, Segurança, VPN]
 ---
 
 Nenhuma casa inteligente é melhor que a rede em que ela roda. A maior parte dos problemas atribuídos ao
 Home Assistant, ao Zigbee ou ao Matter é, na verdade, problema de rede.
+
+Para localizar falhas, [acompanhe o sinal e as reinicializações com ESPHome](/esphome-exemplos/#wifi-uptime). Se ainda está montando a central, veja [como funciona o Home Assistant](/home-assistant/).
 
 ## O básico bem feito
 

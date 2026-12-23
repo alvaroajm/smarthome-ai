@@ -1,5 +1,5 @@
 ---
-title: What is Home Assistant?
+title: Home Assistant for beginners – your first smart home setup
 slug: home-assistant
 key: home-assistant
 description: Discover automations, voice, apps, brands, ESPHome and cameras in a connected home with Home Assistant — what the hub does and why it is the centre of this site.
@@ -11,13 +11,15 @@ level: basico
 section: artigo
 reading: 9 min read
 date: 2026-09-23
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
 Imagine saying **"movie time"** and watching the TV turn on, the curtains close and the lights take on the colour you chose. Or walking into the hallway at night and finding a soft light that stays on only while you need it.
 
 **Home Assistant** brings compatible devices together and turns those ideas into controls, scenes and automations. It is free, open source and prioritises local control. **Home Assistant OS (HAOS)** takes care of installation, updates and Apps: it is the path this guide follows.
+
+Starting from scratch? [Install Home Assistant OS](/en/install-haos/) first. If your hub is running, try [monitoring Wi-Fi with ESPHome](/en/esphome-examples/#wifi-uptime).
 
 ## One dashboard for the whole house
 

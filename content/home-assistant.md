@@ -1,5 +1,5 @@
 ---
-title: O que é Home Assistant?
+title: Home Assistant para iniciantes – como automatizar a casa
 slug: home-assistant
 description: Descubra automações, voz, aplicativos, marcas, ESPHome e câmeras em uma casa conectada com Home Assistant.
 category: Passo a passo
@@ -9,12 +9,15 @@ featured: true
 level: basico
 reading: 9 min de leitura
 date: 2026-09-23
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
 Imagine dizer **“hora do cinema”** e ver a TV ligar, as cortinas fecharem e as luzes assumirem a cor que você escolheu. Ou entrar no corredor à noite e encontrar uma luz suave, acesa apenas enquanto você precisa dela.
 
 O **Home Assistant** reúne aparelhos compatíveis e transforma essas ideias em controles, cenas e automações. É gratuito, de código aberto e dá prioridade ao controle local. O **Home Assistant OS (HAOS)** cuida da instalação, das atualizações e dos Apps: é o caminho deste guia.
+
+Para começar, [prepare a rede Wi-Fi](/rede-wifi/) e [instale o Home Assistant OS](/instalar-haos/). Se já tem a central, experimente [medir o sinal com ESPHome](/esphome-exemplos/#wifi-uptime).
 
 ## Um painel para a casa inteira
 

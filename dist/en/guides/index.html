@@ -59,7 +59,7 @@
     document.addEventListener('click', function(e) {
       const a = e.target.closest('main a[href]');
       if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
-      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant)\/$/.test(a.pathname))
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant|instalar-haos|install-haos)\/$/.test(a.pathname))
         gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
     });
   </script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"SmartHome-AI","alternateName":"SmartHome-AI — Intelligence for your home","url":"https://smarthome-ai.com/en/","inLanguage":"en","description":"Smart homes for beginners: compare platforms, set up Home Assistant OS and connect lights and sensors with Zigbee, ZBT-2 and ZHA. Visual steps, no code.","publisher":{"@type":"Organization","name":"SmartHome-AI","url":"https://smarthome-ai.com","logo":{"@type":"ImageObject","url":"https://smarthome-ai.com/static/img/logo-smarthome-ai-marca.png?v=20261021","width":360,"height":360}}}</script>
@@ -156,7 +156,7 @@
         <a href="/en/home-assistant/">
           <span class="post-icon"><span class="project-icons" aria-hidden="true"><img class="project-logo" data-project="home-assistant" src="/static/img/brands/home-assistant.svg?v=53c14d37" width="32" height="32" alt="" decoding="async"></span></span>
           <span class="post-body">
-            <span class="post-title">What is Home Assistant?</span>
+            <span class="post-title">Home Assistant for beginners – your first smart home setup</span>
             <span class="post-desc">Discover automations, voice, apps, brands, ESPHome and cameras in a connected home with Home Assistant — what the hub does and why it is the centre of this site.</span>
             <span class="post-meta">Step by step · 9 min read</span>
           </span>
@@ -397,7 +397,7 @@
         <a href="/rede-wifi/">
           <span class="post-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><path d="M12 19.5h.01"/></svg></span>
           <span class="post-body">
-            <span class="post-title">Prepare a rede da casa<span class="badge-lang">in Portuguese</span></span>
+            <span class="post-title">Wi-Fi para casa inteligente com Home Assistant e Zigbee<span class="badge-lang">in Portuguese</span></span>
             <span class="post-desc">Prepare a rede da casa para automação: canais de 2,4 GHz sem brigar com o Zigbee, IP reservado, mDNS, VLAN para IoT e diagnóstico de quedas.</span>
             <span class="post-meta">Rede · 9 min de leitura</span>
           </span>

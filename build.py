@@ -698,7 +698,7 @@ def gtag_snippet() -> str:
     document.addEventListener('click', function(e) {
       const a = e.target.closest('main a[href]');
       if (!a || a.origin !== location.origin || a.pathname === location.pathname) return;
-      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant)\/$/.test(a.pathname))
+      if (/^\/(en\/)?(esphome-exemplos|esphome-examples|esphome-esp32|rede-wifi|home-assistant|instalar-haos|install-haos)\/$/.test(a.pathname))
         gtag('event', 'guide_open', {content_id: a.pathname.split('/').at(-2), send_to:'G-5LHWWRMJW0'});
     });'''
         f'\n  </script>'
@@ -775,7 +775,6 @@ def related_html(lang: str, page: Page, pool: list[Page]) -> str:
         "esphome-exemplos": ["rede-wifi", "home-assistant", "esphome-esp32"],
         "esphome-examples": ["esphome-esp32", "home-assistant"],
         "rede-wifi": ["esphome-exemplos", "home-assistant"],
-        "home-assistant": ["esphome-examples" if lang == "en" else "esphome-exemplos", "rede-wifi"],
         "esphome-esp32": ["esphome-examples" if lang == "en" else "esphome-exemplos", "rede-wifi"],
     }.get(page.slug, [])
     ranked = [p for slug in priority for p in pool if p.slug == slug and p.lang == lang]
