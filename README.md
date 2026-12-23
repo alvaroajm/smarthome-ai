@@ -7,9 +7,8 @@ Zigbee2MQTT, ZHA, Matter over Thread, Matter over Wi-Fi, Apple HomeKit, Scrypted
 **Pré-visualização Cloudflare:** https://smarthome-ai.pages.dev
 **Repositório:** https://github.com/alvaroajm/smarthome-ai
 
-> O projeto no Cloudflare Pages está conectado a este repositório: **cada `git push` na branch `main`
-> publica o site automaticamente** (sem build na Cloudflare — a pasta `dist/` já vem pronta).
-> Fluxo de atualização: editar `content/*.md` → `python3 build.py` → `git commit` → `git push`.
+Cada push em `main` publica a pasta versionada `dist/` pelo GitHub Actions.
+Edite o conteúdo, execute `python3 build.py` e `python3 scripts/check.py` e inclua os arquivos gerados no commit.
 
 ---
 
@@ -22,7 +21,7 @@ static/           → CSS, JS e imagens
 build.py          → gerador: lê o conteúdo, aplica os templates e escreve dist/
 serve.py          → servidor local de pré-visualização
 scripts/          → utilitários (verificação e criação de artigos)
-dist/             → SITE GERADO — é esta pasta que o Cloudflare publica
+dist/             → SITE GERADO — pasta publicada pelo GitHub Pages
 ```
 
 Sem frameworks, sem Node.js e com **uma única dependência** (`Markdown`).
@@ -76,43 +75,9 @@ Recursos de escrita disponíveis: tabelas, blocos de código com botão de copia
 
 ## Publicação
 
-### 1. GitHub
+O fluxo `.github/workflows/pages.yml` verifica os links, prepara os caminhos antigos e envia apenas `dist/` ao GitHub Pages. O fluxo Build testa a geração em separado. O domínio configurado no GitHub Pages é `smarthome-ai.com`. A Cloudflare gerencia o DNS dos dois nomes em modo Somente DNS, com destino `alvaroajm.github.io`.
 
-```bash
-git init -b main                       # já feito
-git add -A && git commit -m "mensagem"
-git remote add origin https://github.com/<SEU-USUARIO>/smarthome-ai.git
-git push -u origin main
-```
-
-### 2. Cloudflare Pages
-
-No painel da Cloudflare: **Workers & Pages → Create → Pages → Connect to Git**, escolha este repositório e configure:
-
-| Campo | Valor |
-|---|---|
-| Framework preset | **None** |
-| Build command | *(deixe vazio)* |
-| Build output directory | `dist` |
-
-Como a pasta `dist/` é versionada no repositório, **não é necessário rodar build na Cloudflare** — cada
-`git push` publica o site em segundos.
-
-> **Alternativa** (não versionar `dist/`): acrescente `dist/` ao `.gitignore` e configure
-> Build command: `pip install -r requirements.txt && python build.py` · Output: `dist`.
-
-### 3. Domínio smarthome-ai.com
-
-1. No projeto do Pages: **Custom domains → Set up a custom domain → `smarthome-ai.com`**
-2. Repita para `www.smarthome-ai.com`
-3. Se o domínio já está na Cloudflare, os registros são criados automaticamente. Se estiver em outro
-   registrador, aponte os *nameservers* para a Cloudflare ou crie um `CNAME` para o domínio `*.pages.dev` do projeto.
-4. Em **SSL/TLS**, use o modo **Full (strict)** e ative *Always Use HTTPS*.
-
-Os arquivos `_headers` (cabeçalhos de segurança e cache) e `_redirects` já são copiados para `dist/`
-e lidos automaticamente pelo Cloudflare Pages.
-
----
+A preparação roda somente no ambiente de publicação. Não execute `scripts/prepare_pages.py` diretamente na cópia de trabalho, pois ele modifica `dist/`. Os caminhos antigos de páginas usam redirecionamento HTML e as imagens antigas recebem cópias dos arquivos atuais. O GitHub Pages não processa `_headers` nem `_redirects`. O projeto Cloudflare Pages continua servindo a pré-visualização independente.
 
 ## IndexNow (Bing, Yandex, Seznam)
 
