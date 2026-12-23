@@ -9,6 +9,7 @@ order: 105
 featured: true
 reading: 5 min de leitura
 date: 2026-09-22
+updated: 2026-12-23
 tags: [ESPHome, ESP32, DIY, YAML, Sensores]
 ---
 
@@ -18,11 +19,9 @@ Um sensor que cabe exatamente onde você precisa. Um botão que ativa sua cena f
 
 ## Duas formas de começar
 
-<figure class="feature-figure feature-product"><a href="/static/img/ha-features/esp32.webp" target="_blank" rel="noopener" aria-label="Ampliar: ESP32-DevKitC: placa de uso geral para conectar sensores e outros componentes."><img src="/static/img/ha-features/esp32.webp" width="900" height="389" alt="ESP32-DevKitC: placa de uso geral para conectar sensores e outros componentes." loading="lazy" decoding="async"></a><figcaption>ESP32-DevKitC: placa de uso geral para conectar sensores e outros componentes. · <a class="ext" href="https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html" target="_blank" rel="noopener">Imagem oficial</a></figcaption></figure>
+<figure class="ha-screen"><a href="/static/img/casa-do-autor/tela-esphome.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Tela ESP32-S3 que configurei com o ESPHome, com clima, gráfico e atalhos para os cômodos."><img src="/static/img/casa-do-autor/tela-esphome.jpg" alt="Tela ESP32-S3 que configurei com o ESPHome, com clima, gráfico e atalhos para os cômodos." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Tela ESP32-S3 que configurei com o ESPHome, com clima, gráfico e atalhos para os cômodos. Foto da minha instalação.</figcaption></figure>
 
 As placas ESP32 de desenvolvimento oferecem conexões para sensores, botões e telas. Existem muitas variantes: confira o chip, a pinagem, a memória e os componentes antes de seguir uma receita.
-
-<figure class="feature-figure feature-product"><a href="/static/img/ha-features/atom-s3.webp" target="_blank" rel="noopener" aria-label="Ampliar: M5Stack ATOM-S3: ESP32-S3 com tela, botão e conectores em uma caixinha."><img src="/static/img/ha-features/atom-s3.webp" width="800" height="800" alt="M5Stack ATOM-S3: ESP32-S3 com tela, botão e conectores em uma caixinha." loading="lazy" decoding="async"></a><figcaption>M5Stack ATOM-S3: ESP32-S3 com tela, botão e conectores em uma caixinha. · <a class="ext" href="https://docs.m5stack.com/en/core/AtomS3" target="_blank" rel="noopener">Imagem oficial</a></figcaption></figure>
 
 O **ATOM-S3** inclui uma pequena tela e um botão, úteis para controles e informações. A configuração da tela e de seus componentes é específica. Ele não deve ser confundido com **ATOM Echo**, que possui hardware de áudio e tem um tutorial oficial para usar o Assist.
 
@@ -30,7 +29,7 @@ O **ATOM-S3** inclui uma pequena tela e um botão, úteis para controles e infor
 
 O **ESPHome** é um projeto de código aberto da Open Home Foundation, apoiado pela Nabu Casa. O **Device Builder** pode ser instalado como App no HAOS e organiza seus dispositivos pelo navegador.
 
-<figure class="feature-figure"><a href="/static/img/ha-features/esphome-builder.webp" target="_blank" rel="noopener" aria-label="Ampliar: Tela oficial do ESPHome Device Builder, com dispositivos e seu estado de conexão."><img src="/static/img/ha-features/esphome-builder.webp" width="1000" height="667" alt="Tela oficial do ESPHome Device Builder, com dispositivos e seu estado de conexão." loading="lazy" decoding="async"></a><figcaption>Tela oficial do ESPHome Device Builder, com dispositivos e seu estado de conexão. · <a class="ext" href="https://esphome.io/install/getting-started/" target="_blank" rel="noopener">Imagem oficial</a></figcaption></figure>
+<figure class="ha-screen"><a href="/static/img/minha-instalacao-20261021/esphome-projetos-sanitizado.png" target="_blank" rel="noopener" aria-label="Ampliar: Meus projetos no ESPHome Device Builder, com o estado de cada dispositivo."><img src="/static/img/minha-instalacao-20261021/esphome-projetos-sanitizado.png" alt="Meus projetos no ESPHome Device Builder, com o estado de cada dispositivo." width="1697" height="927" loading="lazy" decoding="async"></a><figcaption>Meus projetos no ESPHome Device Builder, com o estado de cada dispositivo. Um cartão foi ocultado. <a href="/minha-instalacao/">Conheça minha instalação</a>.</figcaption></figure>
 
 1. Em **Configurações → Apps**, abra a loja e instale **ESPHome Device Builder**.
 2. Inicie o App e abra a interface web.

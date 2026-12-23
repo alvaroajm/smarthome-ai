@@ -9,7 +9,7 @@ featured: true
 level: basico
 reading: 7 min de leitura
 date: 2026-09-22
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
@@ -19,7 +19,7 @@ O **Home Assistant OS (HAOS)** é o sistema que cuida da central, das atualizaç
 
 <div class="install-card-grid"><a class="install-card" href="/instalar-green/"><img src="/static/img/hardware/green.webp" width="800" height="533" alt="Home Assistant Green" loading="lazy" decoding="async"><span class="install-card-copy"><span class="eyebrow">01 / Pronto para conectar</span><h3>Home Assistant Green</h3><span class="install-card-description">Ligue a rede e a energia. Crie sua conta e conecte o ZBT-2, pelas telas.</span><span class="install-card-cta">Ver instalação passo a passo →</span></span></a><a class="install-card" href="/instalar-raspberry-pi-5/"><img src="/static/img/devices/raspberry-pi-5-case.jpg" width="800" height="535" alt="Raspberry Pi 5 + NVMe" loading="lazy" decoding="async"><span class="install-card-copy"><span class="eyebrow">02 / Monte sua central</span><h3>Raspberry Pi 5 + NVMe</h3><span class="install-card-description">Escolha placa, case e SSD. Prepare o NVMe no Mac ou PC e instale o HAOS.</span><span class="install-card-cta">Ver instalação passo a passo →</span></span></a><a class="install-card" href="/instalar-mini-pc/"><img src="/static/img/hardware/n150.webp" width="800" height="800" alt="Mini-PC x86-64" loading="lazy" decoding="async"><span class="install-card-copy"><span class="eyebrow">03 / Intel ou AMD</span><h3>Mini-PC x86-64</h3><span class="install-card-description">Prepare o pendrive e grave o HAOS no SSD interno, com um passo a passo visual.</span><span class="install-card-cta">Ver instalação passo a passo →</span></span></a></div>
 
-Ainda não comprou? [Compare os equipamentos, fotos e preços](/#hardware-haos).
+Ainda não comprou? [Compare os equipamentos](/#hardware-haos).
 
 ## Como escolher entre os três
 

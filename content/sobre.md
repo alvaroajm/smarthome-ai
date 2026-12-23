@@ -8,7 +8,7 @@ order: 20
 section: pagina
 reading: 3 min de leitura
 date: 2026-09-21
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Sobre, Contato, Open Source]
 ---
 
@@ -46,7 +46,7 @@ Meu compromisso é **explicar o porquê antes do como**, com orientações para 
 ## Como o site é feito
 
 Construí este site com HTML, CSS e JavaScript sem frameworks. Uso um gerador em **Python** a partir de
-arquivos Markdown, versionado no **GitHub** e publicado no **Cloudflare**. Sem banco de dados, sem
+arquivos Markdown, versionado no **GitHub** e publicado no **GitHub Pages**. Sem banco de dados, sem
 cadastro de leitores. Uso Google Analytics para métricas de acesso e incluí integração com Google AdSense
 para publicidade, sujeita à aprovação do site pelo Google. Anúncios não determinam os temas ou as
 recomendações editoriais. Veja a [Política de privacidade](/privacidade/) para conhecer o uso de cookies,
@@ -92,7 +92,7 @@ Minha rede **Thread** é compartilhada com a rede Thread da **Apple**. Uso o **Z
 
 Na **sala**, tenho uma **tomada Zemismart** que controla as luzes do ambiente. Uso **Philips Hue** na **sala** e na **suíte master**. Aciono as luzes pelo **aplicativo Casa da Apple (HomeKit)** no celular, por voz pela **Alexa** e diretamente pelo **Home Assistant**.
 
-Esta é a minha instalação, não uma lista de produtos que submeti a testes comparativos. Ainda preciso detalhar aqui os modelos exatos dos demais dispositivos. Não apresento essa relação como garantia de compatibilidade para uma compra.
+Esta é a minha instalação, não um teste comparativo. Antes de comprar, confira a compatibilidade do modelo exato.
 
 Uso vários dispositivos que identifiquei como **Echo Dot Max** e **um Echo Studio Max na sala**. Faço a integração da Alexa com o Home Assistant pelo **Nabu Casa**. Também uso **duas Apple TV 4K como centrais do Apple HomeKit**.
 
@@ -104,7 +104,7 @@ Controlo as **tiras de LED da minha instalação pelo WLED, via Wi-Fi**.
 
 ### Câmeras
 
-Uso **Tapo TC70**, **Intelbras iM4** e um **DVR Intelbras**. Na minha instalação, descrevo o caminho das imagens como **câmeras → Home Assistant → Scrypted → HomeKit Secure Video**. Ainda preciso documentar aqui o modelo do DVR, a origem de vídeo e os plugins usados no Scrypted; esse arranjo não é um procedimento universal para outras instalações.
+Uso **Tapo TC70**, **Intelbras iM4** e um **DVR Intelbras**. Na minha casa, as imagens seguem o caminho **câmeras → Home Assistant → Scrypted → HomeKit Secure Video**. Outras instalações podem usar um caminho diferente.
 
 ## Registro da instalação
 

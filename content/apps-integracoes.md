@@ -9,7 +9,7 @@ featured: true
 level: basico
 reading: 8 min de leitura
 date: 2026-09-22
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
@@ -37,7 +37,7 @@ Para adicionar outra, abra **Configurações → Dispositivos e serviços → Ad
 marca ou o serviço e siga as instruções. Alguns aparelhos aparecem automaticamente na seção
 *Descobertos*, porque se anunciam na rede.
 
-<figure class="ha-screen"><a href="/static/img/ha-guide/integrations.png" target="_blank" rel="noopener" aria-label="Ampliar tela: A tela reúne integrações configuradas e aparelhos descobertos."><img src="/static/img/ha-guide/integrations.png" alt="A tela reúne integrações configuradas e aparelhos descobertos." width="1365" height="860" loading="lazy" decoding="async"></a><figcaption>A tela reúne integrações configuradas e aparelhos descobertos. <a class="ext" href="https://www.home-assistant.io/getting-started/integration/" target="_blank" rel="noopener">Tela oficial · Home Assistant</a> <span>Em inglês; os nomes podem variar por versão. Toque para ampliar.</span><a href="/static/img/ha-guide/README.md">Créditos das imagens</a></figcaption></figure>
+<figure class="ha-screen"><a href="/static/img/minha-instalacao-20261021/integracoes.png" target="_blank" rel="noopener" aria-label="Ampliar: Integrações configuradas no meu Home Assistant, com o botão Adicionar integração."><img src="/static/img/minha-instalacao-20261021/integracoes.png" alt="Integrações configuradas no meu Home Assistant, com o botão Adicionar integração." width="2048" height="1087" loading="lazy" decoding="async"></a><figcaption>Integrações configuradas no meu Home Assistant. O botão <strong>Adicionar integração</strong> fica no canto da tela. <a href="/minha-instalacao/">Conheça minha instalação</a>.</figcaption></figure>
 
 ### Local ou nuvem? Leia o selo
 
@@ -78,7 +78,7 @@ Procure **Configurações → Apps** e a loja. Em versões anteriores, o nome po
 
 **ZHA não precisa de MQTT nem de um App adicional.**
 
-<figure class="ha-screen"><a href="/static/img/ha-guide/apps.png" target="_blank" rel="noopener" aria-label="Ampliar tela: A loja de Apps do Home Assistant OS. Você não precisa instalar tudo."><img src="/static/img/ha-guide/apps.png" alt="A loja de Apps do Home Assistant OS. Você não precisa instalar tudo." width="1138" height="608" loading="lazy" decoding="async"></a><figcaption>A loja de Apps do Home Assistant OS. Você não precisa instalar tudo. <a class="ext" href="https://www.home-assistant.io/getting-started/concepts-terminology/" target="_blank" rel="noopener">Tela oficial · Home Assistant</a> <span>Em inglês; os nomes podem variar por versão. Toque para ampliar.</span><a href="/static/img/ha-guide/README.md">Créditos das imagens</a></figcaption></figure>
+<figure class="ha-screen"><a href="/static/img/minha-instalacao-20261021/aplicativos.png" target="_blank" rel="noopener" aria-label="Ampliar: Apps instalados no meu Home Assistant, com o botão Instalar aplicativo."><img src="/static/img/minha-instalacao-20261021/aplicativos.png" alt="Apps instalados no meu Home Assistant, com o botão Instalar aplicativo." width="2048" height="1100" loading="lazy" decoding="async"></a><figcaption>Apps instalados no meu Home Assistant. Você não precisa de todos eles para começar. <a href="/minha-instalacao/">Conheça minha instalação</a>.</figcaption></figure>
 
 ### Os Apps que mais aparecem, e quando cada um entra
 

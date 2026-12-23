@@ -9,7 +9,7 @@ featured: true
 level: basico
 reading: 6 min de leitura
 date: 2026-09-22
-updated: 2026-10-20
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
@@ -33,7 +33,7 @@ Em **Então fazer**, clique em **Adicionar ação**, procure **Luz: ligar** e se
 
 <figure class="ha-screen"><a href="/static/img/ha-guide/action.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Exemplo da ação de ligar luzes; escolha sua lâmpada no campo de alvo."><img src="/static/img/ha-guide/action.png" alt="Exemplo da ação de ligar luzes; escolha sua lâmpada no campo de alvo." width="953" height="330" loading="lazy" decoding="async"></a><figcaption>Exemplo da ação de ligar luzes; escolha sua lâmpada no campo de alvo. <a class="ext" href="https://www.home-assistant.io/getting-started/automation/" target="_blank" rel="noopener">Tela oficial · Home Assistant</a> <span>Em inglês; os nomes podem variar por versão. Toque para ampliar.</span><a href="/static/img/ha-guide/README.md">Créditos das imagens</a></figcaption></figure>
 
-A captura oficial usa uma área como alvo. Para começar, você pode escolher apenas uma luz.
+Você pode escolher uma área inteira como alvo. Para começar, prefira uma luz só.
 
 ## 4. Salve e teste
 

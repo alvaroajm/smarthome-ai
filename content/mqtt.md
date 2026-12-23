@@ -9,6 +9,7 @@ order: 109
 featured: true
 reading: 11 min de leitura
 date: 2026-09-21
+updated: 2026-12-23
 tags: [MQTT, Mosquitto, Zigbee2MQTT, ESPHome, Integração]
 ---
 
@@ -169,3 +170,5 @@ primeira coisa a abrir quando algo "não chega".
 6. **Achar que precisa de MQTT para tudo.** Se o ESPHome se conecta pela API nativa e o Zigbee funciona no
    ZHA, você talvez não precise de broker nenhum. Ele entra quando **mais de um programa** precisa dos
    mesmos dados.
+
+Fonte: [integração MQTT do Home Assistant](https://www.home-assistant.io/integrations/mqtt/).

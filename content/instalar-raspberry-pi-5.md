@@ -9,6 +9,7 @@ featured: false
 level: basico
 reading: 15 min de leitura
 date: 2026-09-22
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
@@ -101,52 +102,14 @@ Conecte Ethernet entre o Pi e o roteador/switch. Confira se o cartão de prepara
 
 <details><summary>Quero começar com microSD e adicionar o SSD depois</summary><p>No Imager, grave HAOS para Pi 5 em um microSD A2 de pelo menos 32 GB e inicie por ele. Depois de fazer um backup, você pode usar <strong>Configurações → Sistema → Armazenamento → Mover disco de dados</strong>, se o SSD for detectado e tiver capacidade maior que a mídia atual. Isso apaga o SSD e transfere os dados; o cartão continua necessário para iniciar. É diferente do caminho principal deste guia, que grava o sistema inteiro no NVMe. Veja a <a href="https://www.home-assistant.io/common-tasks/os/#using-external-data-disk">orientação oficial</a>.</p></details>
 
-## 7. Abra a sua casa no navegador
+## 7. Agora, o primeiro acesso
 
-No **outro computador**, conectado à mesma rede da central, abra [http://homeassistant.local:8123](http://homeassistant.local:8123). Esse computador pode usar Wi-Fi; a central fica ligada ao roteador por Ethernet.
+A partir daqui, o caminho é o mesmo em qualquer central.
 
-1. Aguarde a tela de preparação terminar. O primeiro início baixa componentes e pode demorar, conforme a internet. Mantenha a central ligada.
-2. Se aparecer **Criar minha casa inteligente / Create my smart home**, siga por essa opção. Quem já tem um backup pode escolher restaurá-lo.
-3. Crie o **usuário administrador e uma senha exclusiva**. É uma conta da sua central, diferente da conta opcional da Nabu Casa.
-4. Confira localização, fuso horário e unidades. Autorize compartilhamentos opcionais apenas se desejar.
-5. Conclua até chegar ao painel. Dispositivos encontrados automaticamente podem ser configurados depois.
+1. **Abra o painel:** no outro computador, na mesma rede, acesse `http://homeassistant.local:8123` e crie a sua conta. Se não abrir, veja [o que conferir](/instalar-haos/#se-o-endereco-nao-abrir).
+2. **Conecte o Zigbee:** siga o guia do [ZBT-2 com ZHA](/zbt-dongles/) e adicione o primeiro aparelho.
+3. **Faça o primeiro backup:** em **Configurações → Sistema → Backups**, com uma cópia fora da central. Guarde a chave de criptografia, porque a restauração pede por ela.
 
-<figure class="ha-screen"><a href="/static/img/ha-guide/onboarding.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Crie a conta pelo navegador. O computador apenas mostra a interface; o HAOS roda na central."><img src="/static/img/ha-guide/onboarding.png" alt="Crie a conta pelo navegador. O computador apenas mostra a interface; o HAOS roda na central." width="614" height="575" loading="lazy" decoding="async"></a><figcaption>Crie a conta pelo navegador. O computador apenas mostra a interface; o HAOS roda na central. <a class="ext" href="https://www.home-assistant.io/getting-started/onboarding/" target="_blank" rel="noopener">Tela oficial · Home Assistant</a> <span>Em inglês; os nomes podem variar por versão. Toque para ampliar.</span><a href="/static/img/ha-guide/README.md">Créditos das imagens</a></figcaption></figure>
-
-**O endereço não abriu?** Digite-o na barra de endereços, incluindo `http://` e `:8123`. Confira cabos, energia e se o computador está na mesma rede, fora da rede de convidados. No app do roteador, procure o IP atribuído ao Home Assistant e abra `http://IP-DA-CENTRAL:8123`, substituindo pelo número real. Algumas instalações recentes usam a porta padrão: experimente também [http://homeassistant.local](http://homeassistant.local). Não abra portas no roteador para este acesso dentro de casa.
-
-## 8. Conecte o ZBT-2 e ative o ZHA
-
-O **ZBT-2** é o rádio USB do Zigbee. **ZHA** é a integração que já vem no Home Assistant para cuidar dessa rede. Não precisa instalar MQTT ou outro App.
-
-1. Com o Home Assistant funcionando, conecte o ZBT-2 a uma porta USB da **central**, usando seu cabo. Não o conecte ao computador usado apenas para abrir o navegador.
-2. Deixe o rádio afastado de metal, roteador Wi-Fi e dispositivos USB 3.0, com espaço ao redor da antena.
-3. Abra **Configurações → Dispositivos e serviços**. No dispositivo descoberto **Home Assistant Connect ZBT-2**, escolha **Adicionar / Configurar**.
-4. Selecione **Usar como adaptador Zigbee** e a **instalação recomendada**. Aguarde as etapas de firmware indicadas na tela, sem desconectar o cabo. O assistente cria a integração ZHA.
-5. Se não houver descoberta, use **Adicionar integração** e procure **Home Assistant Connect ZBT-2**. Confira se aparece no hardware da central; siga o [assistente oficial](https://support.nabucasa.com/hc/en-us/articles/29400591254301) para sua versão.
-
-<figure class="ha-screen"><a href="/static/img/ha-guide/zbt-zigbee.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Escolha Zigbee no assistente do ZBT-2; o ZHA será configurado pela interface."><img src="/static/img/ha-guide/zbt-zigbee.png" alt="Escolha Zigbee no assistente do ZBT-2; o ZHA será configurado pela interface." width="564" height="317" loading="lazy" decoding="async"></a><figcaption>Escolha Zigbee no assistente do ZBT-2; o ZHA será configurado pela interface. <a class="ext" href="https://support.nabucasa.com/hc/en-us/articles/29400591254301" target="_blank" rel="noopener">Tela oficial · Nabu Casa</a> <span>Em inglês; os nomes podem variar por versão. Toque para ampliar.</span><a href="/static/img/ha-guide/README.md">Créditos das imagens</a></figcaption></figure>
-
-O ZBT-2 usa **Zigbee ou Thread, um por vez**. Aqui, escolha Zigbee.
-
-## 9. Adicione um sensor ou uma luz
-
-1. Em **Configurações → Dispositivos e serviços → Zigbee Home Automation**, abra **Adicionar dispositivo**.
-2. Perto do ZBT-2, coloque seu sensor ou sua lâmpada em pareamento conforme o manual. O tempo de pressionar o botão varia por modelo; aparelhos ligados a outra central podem precisar de redefinição.
-3. Espere a descoberta e a configuração terminarem. Dê um nome, como **Sensor da porta**, e escolha o cômodo.
-4. Abra o dispositivo e faça um teste: abra a porta ou ligue a luz pela tela. Confira se o estado muda.
-
-<figure class="ha-screen"><a href="/static/img/ha-guide/zha-add.png" target="_blank" rel="noopener" aria-label="Ampliar tela: Use Adicionar dispositivo no ZHA para encontrar o primeiro aparelho Zigbee."><img src="/static/img/ha-guide/zha-add.png" alt="Use Adicionar dispositivo no ZHA para encontrar o primeiro aparelho Zigbee." width="684" height="288" loading="lazy" decoding="async"></a><figcaption>Use Adicionar dispositivo no ZHA para encontrar o primeiro aparelho Zigbee. <a class="ext" href="https://support.nabucasa.com/hc/en-us/articles/29400591254301" target="_blank" rel="noopener">Tela oficial · Nabu Casa</a> <span>Em inglês; os nomes podem variar por versão. Toque para ampliar.</span><a href="/static/img/ha-guide/README.md">Créditos das imagens</a></figcaption></figure>
-
-## 10. Faça o primeiro backup e siga em frente
-
-Em **Configurações → Sistema → Backups**, configure backups automáticos. Guarde uma cópia fora da central e o **kit de emergência / chave de criptografia** indicado na interface; você precisa dele para restaurar backups criptografados. A cópia pode ficar no computador, em armazenamento de rede ou no serviço de nuvem escolhido.
-
-Confira as atualizações em **Configurações** e faça um backup antes de aplicá-las. Para desligar ou mexer no hardware, use **Configurações → Sistema → menu de energia → Desligar sistema**, aguarde o encerramento e só então retire a fonte.
-
-**Seu ponto de chegada:** painel acessível, ZHA configurado e o primeiro dispositivo respondendo. Agora, [crie uma automação simples pelas telas](/primeira-automacao/).
-
-Referências desta parte: [primeiro acesso](https://www.home-assistant.io/getting-started/onboarding/), [ZBT-2 e ZHA](https://support.nabucasa.com/hc/en-us/articles/29400591254301), [backups](https://www.home-assistant.io/common-tasks/general/#backups). [Créditos das novas ilustrações](/static/img/install/README.md).
-
+Depois disso, [crie a sua primeira automação](/primeira-automacao/). Para desligar a central, use **Configurações → Sistema → menu de energia → Desligar sistema** antes de retirar a fonte.
 
 Referências da montagem: [Raspberry Pi / HAOS](https://www.home-assistant.io/installation/raspberrypi/), [M.2 HAT+ e Compact](https://www.raspberrypi.com/documentation/accessories/m2-hat-plus.html), [catálogo oficial do Imager](https://downloads.raspberrypi.com/os_list_imagingutility_v4.json), [bootloader do Pi 5](https://github.com/raspberrypi/rpi-eeprom/blob/master/imager/README-2712.txt) e [Argon ONE V3](https://argon40.com/blogs/argon-resources/argon-one-v3-case-and-m-2-nvme-pcie-case-manual).

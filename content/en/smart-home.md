@@ -11,7 +11,7 @@ level: basico
 section: artigo
 reading: 7 min read
 date: 2026-09-22
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
@@ -71,7 +71,7 @@ Locks, heaters and gates deserve to wait, with the safeguards described in the [
 
 ## How much does it cost to start
 
-A hub, a Zigbee adapter and one bulb are enough to learn everything this path teaches. The guide [Choose your hub](/en/hardware/) compares prices and models; the [Zigbee](/en/zigbee/) guide explains why a mains-powered bulb is worth more than a battery sensor at the beginning. The most expensive mistake is not choosing the wrong hub: it is buying ten cloud devices in a promotional kit before knowing what the house needs.
+A hub, a Zigbee adapter and one bulb are enough to learn everything this path teaches. The guide [Choose your hub](/en/hardware/) compares the options; the [Zigbee](/en/zigbee/) guide explains why a mains-powered bulb is worth more than a battery sensor at the beginning. The most expensive mistake is not choosing the wrong hub: it is buying ten cloud devices in a promotional kit before knowing what the house needs.
 
 ## Minimum vocabulary
 
