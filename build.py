@@ -51,7 +51,7 @@ SITE = {
 # GOOGLE_ADS_ID      → Google Ads (formato "AW-XXXXXXXXXX")
 # Deixe vazio ("") para desabilitar o respectivo rastreamento.
 # --------------------------------------------------------------------------
-GA_MEASUREMENT_ID = "G-1TKBR87DTZ"
+GA_MEASUREMENT_ID = "G-5LHWWRMJW0"
 GOOGLE_ADS_ID     = "AW-18463774874"
 
 # --------------------------------------------------------------------------
