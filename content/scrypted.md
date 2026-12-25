@@ -9,6 +9,7 @@ order: 112
 featured: true
 reading: 9 min de leitura
 date: 2026-09-21
+updated: 2026-12-23
 tags: [Scrypted, Frigate, HomeKit Secure Video, RTSP, Câmeras]
 ---
 
@@ -145,3 +146,5 @@ actions:
         - switch.camera_sala_deteccao
         - switch.camera_corredor_deteccao
 ```
+
+Fontes: [HomeKit no Scrypted](https://docs.scrypted.app/homekit.html) e [hardware recomendado pelo Frigate](https://docs.frigate.video/frigate/hardware/).

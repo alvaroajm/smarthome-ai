@@ -9,7 +9,7 @@ order: 3
 section: pagina
 reading: 3 min read
 date: 2026-09-21
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [About, Contact, Open Source]
 ---
 
@@ -49,7 +49,7 @@ including entity IDs and any text used in labels or notifications.
 ## How this site is built
 
 I built this static site with HTML, CSS and JavaScript without frameworks, using a **Python** generator for
-Markdown files, versioned on **GitHub** and published on **Cloudflare**. There is no reader registration
+Markdown files, versioned on **GitHub** and published on **GitHub Pages**. There is no reader registration
 or site database. I use Google Analytics for traffic metrics and included Google AdSense
 integration for advertising, subject to Google's site approval. Advertising does not determine my
 topics or editorial recommendations. See the [Privacy policy](/en/privacy/) for cookies,
@@ -87,7 +87,7 @@ I also run AI-generated video projects that are not directly related to smart ho
 
 ## Equipment used at home
 
-I use **Home Assistant OS on a mini-PC with a Ryzen 7 processor**, **Zemismart Zigbee smart switches** and **Philips Hue Zigbee lights**.
+I use **Home Assistant OS on a mini-PC with a Ryzen 7 processor**, **Zemismart Zigbee smart switches** and **Philips Hue lights** connected to the **Philips Hue Bridge**.
 
 I control my Zigbee network from **Home Assistant** through **Zigbee2MQTT**, with the **ZBT-2 from Nabu Casa** as the coordinator.
 
@@ -95,7 +95,7 @@ My **Thread** network is shared with **Apple's** Thread network. I use the **ZBT
 
 In my **living room**, a **Zemismart smart plug** controls the room's lights. I use **Philips Hue** in the **living room** and the **primary suite**. I operate the lights from my phone using **Apple Home (HomeKit)**, by voice through **Alexa**, and directly through **Home Assistant**.
 
-This is my installation, not a list of products I subjected to comparative tests. I still need to document the exact models of the other devices here. I do not present this list as a compatibility guarantee for a purchase.
+This is my own setup, not a comparative test. Check compatibility for the exact model before you buy.
 
 I use several devices I identified as **Echo Dot Max** and **one Echo Studio Max in the living room**. I connect Alexa to Home Assistant through **Nabu Casa**. I also use **two Apple TV 4K devices as Apple HomeKit home hubs**.
 
@@ -107,11 +107,11 @@ I control my installation's **LED strips with WLED over Wi-Fi**.
 
 ### Cameras
 
-I use **Tapo TC70**, **Intelbras iM4** and an **Intelbras DVR**. In my setup, I describe the image path as **cameras → Home Assistant → Scrypted → HomeKit Secure Video**. I still need to document the DVR model, video source and Scrypted plugins here; this arrangement is not a universal procedure for other installations.
+I use **Tapo TC70**, **Intelbras iM4** and an **Intelbras DVR**. In my home, video follows this path: **cameras → Home Assistant → Scrypted → HomeKit Secure Video**. Other setups may take a different route.
 
 ## Installation record
 
-See the [installation photo report (in Portuguese)](/minha-instalacao/), including the mini-PC, Mac mini M4, ESP32-S3 display configured with ESPHome, Apple TV and Roborock robot vacuum. The setup also includes a Philips Hue hub.
+See the [installation photo report (in Portuguese)](/minha-instalacao/), including the mini-PC, Mac mini M4, ESP32-S3 display configured with ESPHome, Apple TV and Roborock robot vacuum.
 
 <div class="lesson-split" markdown="0">
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/central-home-assistant.jpg" target="_blank" rel="noopener" aria-label="Enlarge photo: My Home Assistant hub"><img src="/static/img/casa-do-autor/central-home-assistant.jpg" alt="My Home Assistant hub" width="960" height="1280" loading="lazy" decoding="async"></a><figcaption><strong>My Home Assistant hub</strong> The HAOS mini-PC and Mac mini M4 are separate computers.</figcaption></figure>

@@ -9,7 +9,7 @@ featured: true
 level: basico
 reading: 7 min de leitura
 date: 2026-09-22
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
@@ -84,7 +84,7 @@ Fechaduras, aquecedores e portões merecem ficar para depois, com as proteções
 ## Quanto custa começar
 
 Com uma central, um adaptador Zigbee e uma lâmpada, dá para aprender tudo o que esta trilha ensina. O
-guia [Escolha sua central](/hardware/) compara preços e modelos; o guia de [Zigbee](/zigbee/) explica
+guia [Escolha sua central](/hardware/) compara as opções; o guia de [Zigbee](/zigbee/) explica
 por que uma lâmpada ligada à energia vale mais do que um sensor de bateria no começo. O erro mais caro
 não é escolher a central errada: é comprar dez dispositivos de nuvem num kit promocional antes de
 saber o que a casa precisa.
