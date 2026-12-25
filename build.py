@@ -652,7 +652,8 @@ def article_ld(lang: str, page, alternates: dict) -> dict:
         data["dateModified"] = str(page.updated)
     if page.tags:
         data["keywords"] = ", ".join(page.tags)
-    if page.category:
+    # articleSection pertence a Article; páginas comuns (WebPage) não o recebem.
+    if page.category and data["@type"] != "WebPage":
         data["articleSection"] = page.category
     return data
 
