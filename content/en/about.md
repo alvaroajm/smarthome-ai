@@ -49,7 +49,8 @@ including entity IDs and any text used in labels or notifications.
 ## How this site is built
 
 I built this static site with HTML, CSS and JavaScript without frameworks, using a **Python** generator for
-Markdown files, versioned on **GitHub** and published on **Cloudflare**. There is no reader registration
+Markdown files. I version the code on **GitHub** and publish the site through **GitHub Pages**.
+**Cloudflare** manages the domain’s DNS. There is no reader registration
 or site database. I use Google Analytics for traffic metrics and included Google AdSense
 integration for advertising, subject to Google's site approval. Advertising does not determine my
 topics or editorial recommendations. See the [Privacy policy](/en/privacy/) for cookies,

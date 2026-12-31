@@ -46,7 +46,8 @@ Meu compromisso é **explicar o porquê antes do como**, com orientações para 
 ## Como o site é feito
 
 Construí este site com HTML, CSS e JavaScript sem frameworks. Uso um gerador em **Python** a partir de
-arquivos Markdown, versionado no **GitHub** e publicado no **Cloudflare**. Sem banco de dados, sem
+arquivos Markdown. Versiono o código no **GitHub** e publico o site pelo **GitHub Pages**. A **Cloudflare**
+gerencia o DNS do domínio. Sem banco de dados, sem
 cadastro de leitores. Uso Google Analytics para métricas de acesso e incluí integração com Google AdSense
 para publicidade, sujeita à aprovação do site pelo Google. Anúncios não determinam os temas ou as
 recomendações editoriais. Veja a [Política de privacidade](/privacidade/) para conhecer o uso de cookies,

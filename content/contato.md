@@ -51,6 +51,6 @@ ser relatados lá também.
 
 O site aceita contato de fabricantes e projetos para avaliação de produtos, mas mantém independência
 editorial: não há conteúdo pago disfarçado de guia, e eventuais parcerias ou produtos recebidos para
-teste são informados na própria página. A publicidade exibida é veiculada pelo Google AdSense e não
-representa minha recomendação. Veja também a [Política de privacidade](/privacidade/) e os
+teste são informados na própria página. Se houver anúncios em outras páginas do site, eles serão veiculados pelo Google AdSense e não
+representam minha recomendação. Veja também a [Política de privacidade](/privacidade/) e os
 [Termos de uso](/termos/).
