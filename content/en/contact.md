@@ -53,6 +53,6 @@ can be reported there as well.
 
 Manufacturers and projects are welcome to get in touch about product reviews, but the site keeps
 its editorial independence: there is no paid content disguised as a guide, and any partnership or
-review unit is disclosed on the page itself. Ads shown on the site are served by Google AdSense and
-are not my recommendations. See also the [Privacy policy](/en/privacy/) and the
+review unit is disclosed on the page itself. If ads appear on other pages of this site, they are served by Google AdSense and
+do not represent my recommendations. See also the [Privacy policy](/en/privacy/) and the
 [Terms of use](/en/terms/).
