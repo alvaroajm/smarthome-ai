@@ -7,9 +7,9 @@ icon: book
 order: 91
 featured: true
 level: avancado
-reading: 8 min de leitura
+reading: 9 min de leitura
 date: 2026-09-22
-updated: 2026-10-21
+updated: 2026-12-31
 tags: [Home Assistant]
 ---
 
@@ -17,6 +17,20 @@ tags: [Home Assistant]
 rede Zigbee e integrá-la ao Home Assistant. Os dois fazem o mesmo trabalho essencial, parear e
 controlar luzes, interruptores e sensores, mas chegam lá por caminhos diferentes, e é nesses caminhos
 que mora a decisão.
+
+## Como ficou na minha casa
+
+Uso o Zigbee2MQTT na [minha casa](/minha-instalacao/), com **98 dispositivos**. O coordenador é o ZBT-2, ligado por USB a
+um mini-PC que roda só o Home Assistant OS.
+
+- **Por que escolhi o Zigbee2MQTT:** ele é compatível com mais aparelhos e permite configurar mais coisas. Em troca,
+  é mais complicado e dá mais trabalho. Se eu fosse começar hoje, iria de ZHA.
+- **O que deu errado:** antes do ZBT-2, eu usava um SLZB-MR3 ligado pela rede, por Ethernet com PoE. Ele ficou muito
+  lento, o que atribuí à minha rede mesh. Passei o mesmo adaptador para o USB do mini-PC e mudei a configuração, mas o
+  Zigbee2MQTT não iniciou mais.
+- **O que resolveu:** troquei o SLZB-MR3 pelo ZBT-2, em uma conexão USB 2. O Zigbee2MQTT voltou a funcionar e, com o
+  adaptador ligado direto na USB, a rede ficou bem mais rápida.
+- **O que ficou fora dessa rede:** as luzes Philips Hue continuam no hub da Philips, e o ZBT-1 cuida da rede Thread.
 
 ## Como cada um funciona
 
