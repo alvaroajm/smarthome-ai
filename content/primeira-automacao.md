@@ -9,7 +9,7 @@ featured: true
 level: basico
 reading: 6 min de leitura
 date: 2026-09-22
-updated: 2026-12-23
+updated: 2026-12-31
 tags: [Home Assistant]
 ---
 
@@ -90,6 +90,14 @@ Resultado da nova tentativa:
 ```
 
 Se pedir ajuda pelo [contato do site](/sobre/#contato-e-correcoes), informe em qual etapa parou. Isso é mais útil para reproduzir o problema do que apenas dizer “a automação não funciona”.
+
+## A primeira automação da minha casa
+
+A primeira que montei usava **sensor de presença**: a luz acende quando alguém entra e apaga depois. Comecei
+pelo **banheiro**, pela **cozinha** e pelo **corredor**.
+
+Neste guia, comecei pelo pôr do sol porque ele não exige comprar um sensor. Depois que a sua regra funcionar, a
+presença é um bom segundo passo.
 
 ## Funcionou? Pare por aqui por enquanto
 

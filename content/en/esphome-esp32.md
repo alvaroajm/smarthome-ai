@@ -11,13 +11,23 @@ featured: true
 section: artigo
 reading: 5 min read
 date: 2026-09-22
-updated: 2026-12-23
+updated: 2026-12-31
 tags: [ESPHome, ESP32, DIY, YAML, Sensors]
 ---
 
 A sensor that fits exactly where you need it. A button that triggers your favourite scene. A tiny screen showing the bedroom temperature. **ESP32 + ESPHome** lets you build these small projects and connect them to Home Assistant.
 
 **IoT** means connected objects exchanging information. **DIY** is doing it yourself. Here, your board talks to the hub over the local network; you don't need a manufacturer's app for each project.
+
+## What I use at home
+
+In [my own home](/en/about/), ESPHome runs on ESP32 devices that do three jobs:
+
+- **Touch screens:** they show information and give me shortcuts to each room, as in the photo just below.
+- **Bluetooth Proxy:** it brings Bluetooth devices that are far from the hub into Home Assistant.
+- **Infrared (IR) receivers:** they read the signals from remote controls.
+
+The [example gallery](/en/esphome-examples/) covers all three types.
 
 ## Two ways to start
 

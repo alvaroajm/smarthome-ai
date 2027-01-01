@@ -9,12 +9,23 @@ order: 112
 featured: true
 reading: 9 min de leitura
 date: 2026-09-21
-updated: 2026-12-23
+updated: 2026-12-31
 tags: [Scrypted, Frigate, HomeKit Secure Video, RTSP, Câmeras]
 ---
 
 Câmera é o dispositivo mais sensível da casa — e o que mais tenta te empurrar para uma assinatura em nuvem.
 Dá para fazer tudo localmente, com qualidade melhor e sem mensalidade.
+
+## Como ficou na minha casa
+
+Uso o **Scrypted** porque ele me permite enviar as imagens das câmeras direto para o **Apple HomeKit** e usar o
+**HomeKit Secure Video (HKSV)**, o recurso de gravação da própria Apple.
+
+- **Câmeras:** Tapo TC70, Intelbras iM4 e um DVR Intelbras.
+- **Caminho das imagens:** câmeras → Home Assistant → Scrypted → HomeKit Secure Video.
+- **Centrais do HomeKit:** duas Apple TV 4K.
+
+O restante da casa está em [Minha instalação](/minha-instalacao/).
 
 ## Os três papéis (e por que não competem entre si)
 
