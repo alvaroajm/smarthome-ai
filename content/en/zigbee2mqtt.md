@@ -26,6 +26,18 @@ I use Zigbee2MQTT in [my own home](/en/about/), with **98 devices**. The coordin
 - **What fixed it:** I replaced the SLZB-MR3 with the ZBT-2, on a USB 2 connection. Zigbee2MQTT worked again and, with the adapter plugged straight into USB, the network became much faster.
 - **What I keep off this network:** the Philips Hue lights stay on the Philips Hue Bridge, and the ZBT-1 handles the Thread network.
 
+### My network map
+
+<figure class="ha-screen" style="max-width:560px;margin-inline:auto"><a href="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" target="_blank" rel="noopener" aria-label="Enlarge the Zigbee network map"><img src="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" alt="Zigbee network map, with the coordinator at the top and lines linking the plugs, switches, sensors and routers in each room. Labels are in Portuguese." width="1614" height="3591" loading="lazy" decoding="async"></a><figcaption>My Zigbee network in a scan from 31 December 2026. In this copy, I replaced people’s names, device addresses and a few sensor names. The labels are in Portuguese.</figcaption></figure>
+
+The scan found the path of 74 devices: **21 talk straight to the coordinator**, and the other 53 go through one or more routers, such as mains-powered plugs and switches.
+
+- **Number beside the name:** the signal of the link to the next device on the path (LQI). It runs from 0 to 255, and higher is better.
+- **Solid or dashed line:** the devices themselves reported the solid ones; the dashed ones are estimates.
+- **Red line:** a signal below 90, a cut-off chosen for this map.
+
+Zigbee routes change on their own, so the map is a snapshot of that day.
+
 ## Compare the paths
 
 **ZHA** connects Home Assistant directly to a compatible coordinator. **Zigbee2MQTT** manages the coordinator in a separate service and exchanges messages with Home Assistant through an [MQTT broker](/en/mqtt/).
