@@ -9,7 +9,7 @@ featured: true
 level: avancado
 reading: 9 min de leitura
 date: 2026-09-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [Home Assistant]
 ---
 
@@ -20,7 +20,7 @@ que mora a decisão.
 
 ## Como ficou na minha casa
 
-Uso o Zigbee2MQTT na [minha casa](/minha-instalacao/), com **98 dispositivos**. O coordenador é o ZBT-2, ligado por USB a
+Uso o Zigbee2MQTT na [minha casa](/minha-instalacao/), com **81 dispositivos**. O coordenador é o ZBT-2, ligado por USB a
 um mini-PC que roda só o Home Assistant OS.
 
 - **Por que escolhi o Zigbee2MQTT:** ele é compatível com mais aparelhos e permite configurar mais coisas. Em troca,
@@ -31,6 +31,20 @@ um mini-PC que roda só o Home Assistant OS.
 - **O que resolveu:** troquei o SLZB-MR3 pelo ZBT-2, em uma conexão USB 2. O Zigbee2MQTT voltou a funcionar e, com o
   adaptador ligado direto na USB, a rede ficou bem mais rápida.
 - **O que ficou fora dessa rede:** as luzes Philips Hue continuam no hub da Philips, e o ZBT-1 cuida da rede Thread.
+
+### O mapa da minha rede
+
+<figure class="ha-screen"><a href="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" target="_blank" rel="noopener" aria-label="Ampliar o mapa da rede Zigbee"><img src="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" alt="Mapa da rede Zigbee, com o coordenador no alto e linhas que ligam tomadas, interruptores, sensores e roteadores de cada cômodo." width="2560" height="1977" loading="lazy" decoding="async"></a><figcaption>Minha rede Zigbee em uma varredura de 31/12/2026. Nesta cópia, troquei nomes de pessoas, endereços dos aparelhos e alguns nomes de sensores.</figcaption></figure>
+
+A varredura identificou o caminho de 74 aparelhos: **21 falam direto com o coordenador**, e os outros 53 passam por um
+ou mais roteadores, como tomadas e interruptores ligados à energia.
+
+- **Número ao lado do nome:** é o sinal da ligação com o próximo aparelho do caminho (LQI). Vai de 0 a 255, e maior é
+  melhor.
+- **Linha cheia ou tracejada:** a cheia foi informada pelos próprios aparelhos; a tracejada é uma estimativa.
+- **Linha vermelha:** sinal abaixo de 90, um corte escolhido para este mapa.
+
+As rotas Zigbee mudam sozinhas, então o mapa vale como um retrato daquele dia.
 
 ## Como cada um funciona
 
