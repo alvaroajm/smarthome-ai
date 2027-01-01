@@ -11,6 +11,7 @@ level: basico
 section: artigo
 reading: 2 min read
 date: 2026-12-23
+updated: 2026-12-31
 tags: [Home Assistant, Automation, Lighting]
 ---
 
@@ -39,5 +40,11 @@ Before the next sunset, leave the automation enabled and switch the lamp off aga
 | The lamp turns off again | Check its history for a competing automation or schedule. |
 
 If the room gets dark early, try an offset of minus 15 minutes and observe it for a few evenings. Change one setting at a time.
+
+## The first automation in my home
+
+My first one used a **presence sensor**: the light comes on when someone walks in and goes off afterwards. I started with the **bathroom**, the **kitchen** and the **hallway**.
+
+This guide starts with sunset because you don't need to buy a sensor for it. Once your rule works, presence is a good second step.
 
 Sources: [Automation basics](https://www.home-assistant.io/getting-started/automation/) and [testing and traces](https://www.home-assistant.io/docs/automation/troubleshooting/).
