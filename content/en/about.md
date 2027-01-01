@@ -9,7 +9,7 @@ order: 3
 section: pagina
 reading: 3 min read
 date: 2026-09-21
-updated: 2026-12-23
+updated: 2026-12-31
 tags: [About, Contact, Open Source]
 ---
 
@@ -108,7 +108,7 @@ I control my installation's **LED strips with WLED over Wi-Fi**.
 
 ### Cameras
 
-I use **Tapo TC70**, **Intelbras iM4** and an **Intelbras DVR**. In my home, video follows this path: **cameras → Home Assistant → Scrypted → HomeKit Secure Video**. Other setups may take a different route.
+I use **Tapo TC70**, **Intelbras iM4** and an **Intelbras DVR**. In my home, video follows this path: **cameras → Home Assistant → Scrypted → HomeKit Secure Video**. I use Scrypted because it lets me send the cameras straight to Apple HomeKit and use HomeKit Secure Video. Other setups may take a different route.
 
 ## Installation record
 

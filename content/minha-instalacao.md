@@ -9,7 +9,7 @@ featured: true
 level: avancado
 reading: 5 min de leitura
 date: 2026-10-20
-updated: 2026-12-23
+updated: 2026-12-31
 tags: [Home Assistant, ESPHome, WLED, HomeKit, Alexa]
 ---
 
@@ -79,7 +79,7 @@ As luzes Philips Hue da sala e da suíte master ficam ligadas ao **hub da Philip
 
 ## Câmeras: equipamentos e caminho das imagens
 
-Uso **Tapo TC70**, **Intelbras iM4** e um **DVR Intelbras**. Na minha casa, as imagens seguem este caminho: **câmeras → Home Assistant → Scrypted → HomeKit Secure Video**. É o arranjo que montei, e não o único possível. O [guia de câmeras](/scrypted/) mostra outras opções.
+Uso **Tapo TC70**, **Intelbras iM4** e um **DVR Intelbras**. Na minha casa, as imagens seguem este caminho: **câmeras → Home Assistant → Scrypted → HomeKit Secure Video**. Uso o Scrypted porque ele envia as câmeras direto para o Apple HomeKit e me deixa usar o HomeKit Secure Video. É o arranjo que montei, e não o único possível. O [guia de câmeras](/scrypted/) mostra outras opções.
 
 ## Telas da minha instalação
 
