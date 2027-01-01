@@ -28,7 +28,7 @@ I use Zigbee2MQTT in [my own home](/en/about/), with **98 devices**. The coordin
 
 ### My network map
 
-<figure class="ha-screen" style="max-width:560px;margin-inline:auto"><a href="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" target="_blank" rel="noopener" aria-label="Enlarge the Zigbee network map"><img src="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" alt="Zigbee network map, with the coordinator at the top and lines linking the plugs, switches, sensors and routers in each room. Labels are in Portuguese." width="1614" height="3591" loading="lazy" decoding="async"></a><figcaption>My Zigbee network in a scan from 31 December 2026. In this copy, I replaced people’s names, device addresses and a few sensor names. The labels are in Portuguese.</figcaption></figure>
+<figure class="ha-screen"><a href="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" target="_blank" rel="noopener" aria-label="Enlarge the Zigbee network map"><img src="/static/img/rede-zigbee-20261231/mapa-sanitizado.webp" alt="Zigbee network map, with the coordinator at the top and lines linking the plugs, switches, sensors and routers in each room. Labels are in Portuguese." width="2560" height="1977" loading="lazy" decoding="async"></a><figcaption>My Zigbee network in a scan from 31 December 2026. In this copy, I replaced people’s names, device addresses and a few sensor names. The labels are in Portuguese.</figcaption></figure>
 
 The scan found the path of 74 devices: **21 talk straight to the coordinator**, and the other 53 go through one or more routers, such as mains-powered plugs and switches.
 
