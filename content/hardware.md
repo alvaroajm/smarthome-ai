@@ -2,14 +2,14 @@
 level: avancado
 title: Escolha sua central
 slug: hardware
-description: Home Assistant Green, Raspberry Pi 5 ou mini-PC: desempenho, consumo, consulta de preços e para quem cada central faz sentido, com fotos e tabela.
+description: Home Assistant Green, Raspberry Pi 5 ou mini-PC: desempenho, consumo e para quem cada central faz sentido, com tabela comparativa.
 category: Hardware
 icon: server
 order: 104
 featured: true
 reading: 9 min de leitura
 date: 2026-09-21
-updated: 2026-10-22
+updated: 2026-12-23
 tags: [Raspberry Pi, Mini-PC, Proxmox, NAS, Hardware]
 ---
 
@@ -22,7 +22,6 @@ Quem escolhe hardware demais acaba com um servidor para cuidar; quem escolhe de 
 |---|---|---|---|---|
 | **Instalação** | Ligou, funcionou | Média | Média | Avançada (Docker/VM) |
 | **Consumo típico** | ~2 W | 4–7 W | 7–15 W | 20–40 W |
-| **Consulta de preços (BR)** | Consultar fornecedores | Cotar kit completo | Consultar modelo e disponibilidade | Já é seu |
 | **Roda Frigate/IA** | Não | Limitado | **Sim** (veja Intel x AMD abaixo) | Sim |
 | **Expansão** | Baixa | Boa (HAT, PoE) | Ótima | Ótima |
 | **Manutenção** | Mínima | Baixa | Baixa | Alta |
@@ -31,22 +30,16 @@ Quem escolhe hardware demais acaba com um servidor para cuidar; quem escolhe de 
     Quer uma casa inteligente? **HA Green ou Pi 5 com SSD.** Quer também câmeras com detecção de objetos,
     dupla função de servidor de mídia e experimentos com IA local? **Mini-PC x86.**
 
-### Consulta de preços
+### Quanto custa de verdade
 
-As [fontes e ofertas da comparação na home](/#hardware-haos) foram consultadas em **21/10/2026**.
-Para o Green, consulte fornecedores e confirme frete e tributos de importação. No Pi 5, cote o kit
-completo: placa, SSD, case, cooler, fonte e adaptador M.2. O NTC 14N150-1103 de 16 GB/512 GB estava
-esgotado e sem preço no anúncio consultado; confirme disponibilidade e preço. Para Ryzen 5,
-consulte o modelo escolhido e confirme CPU, RAM e SSD.
-
-As ofertas Ryzen 7 são de dois modelos distintos: **GMKtec K6 7840HS, 16 GB DDR5 e SSD de 1 TB**, e
-**GMKtec K8 Plus 8845HS, 32 GB DDR5 e NVMe de 1 TB**. Os valores anunciados e as condições de Pix
-estão nas fontes da home. Confirme condições, tributos e disponibilidade antes da compra.
+Compare o conjunto pronto para ligar, e não só a peça principal. No Pi 5, some placa, SSD, case, cooler,
+fonte e adaptador M.2. No mini-PC, confira se RAM e SSD já vêm instalados. Em todos os casos, inclua o
+ZBT-2, o frete e os impostos. Os preços mudam com frequência, por isso esta página não lista valores.
 
 ## Armazenamento: onde quase todo projeto morre
 
 - **Cartão microSD: não.** O Home Assistant grava métricas continuamente no banco de dados; cartões de consumo
-  desgastam e corrompem, em geral entre 6 e 18 meses.
+  desgastam e corrompem, muitas vezes antes do que se espera.
 - **SSD NVMe via HAT** no Raspberry Pi 5 ou **SSD interno** no mini-PC é o padrão hoje.
 - 128 GB bastam para o sistema; câmeras exigem disco à parte (e, de preferência, um HDD, que aguenta escrita contínua).
 - Se você insiste em SD para testar, **reduza a retenção** do recorder e mantenha backups diários.
@@ -145,11 +138,11 @@ Dois avisos que valem mais que qualquer benchmark:
 ## O detalhe que salva a rede Zigbee
 
 Coordenadores USB (SkyConnect/ZBT-1, Sonoff ZBDongle, ConBee) operam em 2,4 GHz — exatamente a faixa que as
-portas **USB 3.0 e SSDs NVMe poluem** com ruído eletromagnético. Plugar o dongle direto no gabinete é a causa
-número um de "meus sensores caem sozinhos".
+portas **USB 3.0 e SSDs NVMe poluem** com ruído eletromagnético. Plugar o dongle direto no gabinete é uma
+causa comum de "meus sensores caem sozinhos".
 
-**Solução**: extensão USB 2.0 de 1 a 2 metros, dongle longe do servidor, do roteador e de qualquer metal.
-É barato e resolve 80% dos problemas de estabilidade.
+**Solução**: uma extensão USB 2.0, com o dongle longe do servidor, do roteador e de qualquer metal.
+O Zigbee2MQTT diz que 50 cm já reduzem a interferência.
 
 ## Energia e continuidade
 
@@ -167,3 +160,5 @@ número um de "meus sensores caem sozinhos".
 5. **Só depois** pense em painel dedicado, voz e câmeras
 
 Comprar nessa ordem evita a gaveta cheia de aparelhos que nunca foram integrados.
+
+Fontes: [instalação do Home Assistant](https://www.home-assistant.io/installation/), [hardware recomendado pelo Frigate](https://docs.frigate.video/frigate/hardware/) e [estabilidade da rede Zigbee](https://www.zigbee2mqtt.io/advanced/zigbee/02_improve_network_range_and_stability.html).

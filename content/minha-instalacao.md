@@ -9,21 +9,21 @@ featured: true
 level: avancado
 reading: 5 min de leitura
 date: 2026-10-20
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Home Assistant, ESPHome, WLED, HomeKit, Alexa]
 ---
 
-Esta é a instalação que montei na minha casa. Reuni aqui minhas fotografias e os equipamentos que uso para iluminação, câmeras e diferentes formas de controle. Ainda preciso documentar alguns detalhes para transformar este registro em um tutorial completo.
+Esta é a instalação que montei na minha casa. Reuni aqui minhas fotografias, os equipamentos que uso e as telas do meu Home Assistant, para mostrar como iluminação, câmeras, voz e telas convivem numa casa só.
 
 ## A sala e as formas de controle
 
-Aciono as luzes pelo **Home Assistant**, pelo **aplicativo Casa da Apple** e por **voz pela Alexa**. Uma tomada Zemismart instalada na sala controla luzes desse ambiente. Há também interruptores Zemismart Zigbee e luzes Philips Hue Zigbee na casa, com Hue na sala e na suíte master.
+Aciono as luzes pelo **Home Assistant**, pelo **aplicativo Casa da Apple** e por **voz pela Alexa**. Uma tomada Zemismart instalada na sala controla luzes desse ambiente. Há também interruptores Zemismart Zigbee e luzes Philips Hue na casa, na sala e na suíte master.
 
 As **tiras de LED são controladas pelo WLED via Wi-Fi**. A foto mostra a iluminação azul na sala; ela não é uma medição de brilho nem uma comparação antes e depois.
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/sala-luz-azul.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Sala com iluminação azul junto à cristaleira e robô aspirador na base."><img src="/static/img/casa-do-autor/sala-luz-azul.jpg" alt="Sala com iluminação azul junto à cristaleira e robô aspirador na base." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Sala com iluminação azul junto à cristaleira e robô aspirador na base. Foto da minha instalação.</figcaption></figure>
 
-Ter várias formas de comando atende a situações diferentes: o painel reúne os controles, o celular permite escolher uma luz pelo aplicativo e a voz dispensa abrir uma tela. Neste relato, esses são comandos solicitados pelo morador. Não foi documentada uma regra automática por horário ou presença.
+Ter várias formas de comando atende a situações diferentes: o painel reúne os controles, o celular permite escolher uma luz pelo aplicativo e a voz dispensa abrir uma tela.
 
 ## Interruptores na parede e controle Broadlink
 
@@ -31,7 +31,7 @@ Os **interruptores Zemismart Zigbee** também fazem parte da instalação. Na fo
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/interruptores-zemismart.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Interruptores Zemismart Zigbee instalados na parede, com identificação dos comandos."><img src="/static/img/casa-do-autor/interruptores-zemismart.jpg" alt="Interruptores Zemismart Zigbee instalados na parede, com identificação dos comandos." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Interruptores Zemismart Zigbee instalados na parede, com identificação dos comandos. Foto da minha instalação.</figcaption></figure>
 
-Uso ainda um **controle Broadlink IR e RF**. Ainda não detalhei aqui o modelo exato, os aparelhos comandados e a configuração de integração; a fotografia mostra o equipamento instalado.
+Uso ainda um **controle Broadlink IR e RF**, instalado na parede. A integração Broadlink aparece entre as do meu Home Assistant, na captura mais abaixo.
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/controle-broadlink.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Controle Broadlink IR e RF instalado na parede, na minha instalação."><img src="/static/img/casa-do-autor/controle-broadlink.jpg" alt="Controle Broadlink IR e RF instalado na parede, na minha instalação." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Controle Broadlink IR e RF instalado na parede, na minha instalação. Foto da minha instalação.</figcaption></figure>
 
@@ -55,7 +55,7 @@ Uso vários Echo Dot Max e um aparelho que identifiquei como Echo Studio Max na 
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/echo-sala.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Dispositivo Echo da sala, que identifiquei como Echo Studio Max."><img src="/static/img/casa-do-autor/echo-sala.jpg" alt="Dispositivo Echo da sala, que identifiquei como Echo Studio Max." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Dispositivo Echo da sala, que identifiquei como Echo Studio Max. Foto da minha instalação.</figcaption></figure>
 
-Há **duas Apple TV 4K usadas como centrais do Apple HomeKit**. Uma delas aparece abaixo. A geração das Apple TV e o caminho exato de exposição dos dispositivos ao HomeKit ainda não foram registrados neste relato.
+Uso **duas Apple TV 4K como centrais do Apple HomeKit**. Uma delas aparece abaixo.
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/apple-tv.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Uma das Apple TV 4K utilizadas como centrais do Apple HomeKit."><img src="/static/img/casa-do-autor/apple-tv.jpg" alt="Uma das Apple TV 4K utilizadas como centrais do Apple HomeKit." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Uma das Apple TV 4K utilizadas como centrais do Apple HomeKit. Foto da minha instalação.</figcaption></figure>
 
@@ -67,21 +67,19 @@ A tela **ESP32-S3 foi configurada pelo ESPHome do Home Assistant**. Na foto, apa
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/tela-esphome.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Tela ESP32-S3 que configurei com ESPHome, mostrando informações e atalhos para os cômodos."><img src="/static/img/casa-do-autor/tela-esphome.jpg" alt="Tela ESP32-S3 que configurei com ESPHome, mostrando informações e atalhos para os cômodos." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Tela ESP32-S3 que configurei com ESPHome, mostrando informações e atalhos para os cômodos. Foto da minha instalação.</figcaption></figure>
 
-Para reproduzir essa tela seriam necessários o modelo completo da placa, o display utilizado e a configuração ESPHome. Esses arquivos ainda não acompanham este relato. O [guia de ESPHome e ESP32](/esphome-esp32/) apresenta os conceitos para iniciar um projeto próprio.
+Para montar a sua, comece pelo guia de [ESPHome e ESP32](/esphome-esp32/) e veja os [exemplos de configuração](/esphome-exemplos/), que incluem painéis de toque.
 
 ## Robô aspirador e hub Philips Hue
 
-Um **robô aspirador Roborock** e sua base ficam na sala. A fotografia documenta o equipamento, mas não estabelece seu modelo exato, uma rotina de limpeza ou integração com o Home Assistant.
+Um **robô aspirador Roborock** e sua base ficam na sala.
 
 <figure class="ha-screen"><a href="/static/img/casa-do-autor/roborock.jpg" target="_blank" rel="noopener" aria-label="Ampliar: Robô aspirador Roborock junto à base, instalado na sala."><img src="/static/img/casa-do-autor/roborock.jpg" alt="Robô aspirador Roborock junto à base, instalado na sala." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>Robô aspirador Roborock junto à base, instalado na sala. Foto da minha instalação.</figcaption></figure>
 
-Também uso um **hub Philips Hue**. Ainda falta documentar quais luzes estão vinculadas a esse hub e como ele se conecta aos demais sistemas.
+As luzes Philips Hue da sala e da suíte master ficam ligadas ao **hub da Philips**, separadas da rede Zigbee que controlo pelo Zigbee2MQTT.
 
-## Câmeras: equipamentos e fluxo relatado
+## Câmeras: equipamentos e caminho das imagens
 
-Uso **Tapo TC70**, **Intelbras iM4** e um **DVR Intelbras**, cujo modelo ainda preciso registrar aqui. Descrevo o caminho das imagens da minha instalação como **câmeras → Home Assistant → Scrypted → HomeKit Secure Video**.
-
-Antes de transformar esse relato em instruções, é necessário registrar a origem de vídeo configurada no Scrypted e os plugins usados. Essa sequência não deve ser interpretada como exigência de que toda instalação Scrypted passe pelo Home Assistant. Veja o [guia de câmeras](/scrypted/) para o contexto das ferramentas.
+Uso **Tapo TC70**, **Intelbras iM4** e um **DVR Intelbras**. Na minha casa, as imagens seguem este caminho: **câmeras → Home Assistant → Scrypted → HomeKit Secure Video**. É o arranjo que montei, e não o único possível. O [guia de câmeras](/scrypted/) mostra outras opções.
 
 ## Telas da minha instalação
 
@@ -111,14 +109,12 @@ Estas capturas mostram como organizei algumas interfaces do Home Assistant e do 
 
 <figure class="ha-screen"><a href="/static/img/minha-instalacao-20261021/claude-terminal.png" target="_blank" rel="noopener" aria-label="Ampliar captura do Claude Terminal Pro no Home Assistant"><img src="/static/img/minha-instalacao-20261021/claude-terminal.png" alt="Interface do Claude Terminal Pro aberta no Home Assistant, com a mensagem de que não há sessão iniciada." width="2047" height="1109" loading="lazy" decoding="async"></a><figcaption>Interface do Claude Terminal Pro no meu Home Assistant. A mensagem visível informa que não há sessão iniciada; esta captura não demonstra comandos ou automações executados.</figcaption></figure>
 
-## O que falta para reproduzir esta instalação
+## Quer montar algo parecido?
 
-| Parte | Informação que precisa acompanhar um passo a passo |
-|---|---|
-| Zigbee | Modelos exatos dos dispositivos e configuração necessária para reproduzir a rede. |
-| WLED | Controlador das tiras e sua configuração. |
-| ESPHome | Modelo completo da tela e YAML sem credenciais. |
-| Câmeras | Modelo do DVR, plugins e origem de vídeo no Scrypted. |
-| Rotinas | Gatilho, ação esperada, teste realizado e resultado observado. |
+- **Rede Zigbee:** compare [ZHA e Zigbee2MQTT](/zigbee2mqtt/) antes de escolher.
+- **Telas e sensores próprios:** comece por [ESPHome e ESP32](/esphome-esp32/).
+- **Câmeras no app Casa:** veja o guia do [Scrypted](/scrypted/).
+- **Voz pela Alexa:** veja o [Home Assistant Cloud](/nabu-casa/).
+- **App Casa:** veja o guia do [Apple HomeKit](/apple-homekit/).
 
-A descrição separa os equipamentos em uso das configurações ainda não documentadas. Para relatar uma falha ou sugerir uma etapa a detalhar, use o [meu contato](/sobre/#contato-e-correcoes).
+Ficou com dúvida sobre alguma parte? [Fale comigo](/contato/).

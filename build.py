@@ -773,7 +773,7 @@ def base_context(lang: str, page_title: str, description: str, url_path: str,
         "ui_search_suggest": ui["search_suggest"],
         "ui_to_top": ui["to_top"],
         "extra_head": gtag_snippet() + jsonld(site_ld(lang)) + extra_head,
-        "adsense_code": "<!-- No advertising on this page -->" if url_path in ("/contato/", "/en/contact/", "/privacidade/", "/en/privacy/", "/termos/", "/en/terms/", "/404.html", "/en/404.html") else (
+        "adsense_code": "<!-- No advertising on this page -->" if url_path in ("/contato/", "/en/contact/", "/privacidade/", "/en/privacy/", "/termos/", "/en/terms/", "/artigos/", "/en/guides/", "/404.html", "/en/404.html") else (
             '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633113806110595" crossorigin="anonymous"></script>'
         ),
         "tagline_meta": esc(cfg["tagline"]),

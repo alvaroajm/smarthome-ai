@@ -11,7 +11,7 @@ featured: true
 section: artigo
 reading: 5 min read
 date: 2026-09-22
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [ESPHome, ESP32, DIY, YAML, Sensors]
 ---
 
@@ -21,11 +21,9 @@ A sensor that fits exactly where you need it. A button that triggers your favour
 
 ## Two ways to start
 
-<figure class="feature-figure feature-product"><a href="/static/img/ha-features/esp32.webp" target="_blank" rel="noopener" aria-label="Enlarge: ESP32-DevKitC: a general-purpose board for connecting sensors and other components."><img src="/static/img/ha-features/esp32.webp" width="900" height="389" alt="ESP32-DevKitC: a general-purpose board for connecting sensors and other components." loading="lazy" decoding="async"></a><figcaption>ESP32-DevKitC: a general-purpose board for connecting sensors and other components. · <a class="ext" href="https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html" target="_blank" rel="noopener">Official image</a></figcaption></figure>
+<figure class="ha-screen"><a href="/static/img/casa-do-autor/tela-esphome.jpg" target="_blank" rel="noopener" aria-label="Enlarge: ESP32-S3 display I set up with ESPHome, showing weather, a chart and room shortcuts."><img src="/static/img/casa-do-autor/tela-esphome.jpg" alt="ESP32-S3 display I set up with ESPHome, showing weather, a chart and room shortcuts." width="960" height="1280" loading="lazy" decoding="async"></a><figcaption>ESP32-S3 display I set up with ESPHome, showing weather, a chart and room shortcuts. Photo of my own setup.</figcaption></figure>
 
 ESP32 development boards offer connections for sensors, buttons and screens. There are many variants: check the chip, the pinout, the memory and the components before following a recipe.
-
-<figure class="feature-figure feature-product"><a href="/static/img/ha-features/atom-s3.webp" target="_blank" rel="noopener" aria-label="Enlarge: M5Stack ATOM-S3: an ESP32-S3 with a screen, a button and connectors in a tiny case."><img src="/static/img/ha-features/atom-s3.webp" width="800" height="800" alt="M5Stack ATOM-S3: an ESP32-S3 with a screen, a button and connectors in a tiny case." loading="lazy" decoding="async"></a><figcaption>M5Stack ATOM-S3: an ESP32-S3 with a screen, a button and connectors in a tiny case. · <a class="ext" href="https://docs.m5stack.com/en/core/AtomS3" target="_blank" rel="noopener">Official image</a></figcaption></figure>
 
 The **ATOM-S3** includes a small screen and a button, useful for controls and information. Configuring the screen and its components is specific to the board. It should not be confused with the **ATOM Echo**, which has audio hardware and an official tutorial for using Assist.
 
@@ -33,7 +31,7 @@ The **ATOM-S3** includes a small screen and a button, useful for controls and in
 
 **ESPHome** is an open-source project from the Open Home Foundation, backed by Nabu Casa. The **Device Builder** can be installed as an App on HAOS and organises your devices from the browser.
 
-<figure class="feature-figure"><a href="/static/img/ha-features/esphome-builder.webp" target="_blank" rel="noopener" aria-label="Enlarge: Official ESPHome Device Builder screen, showing devices and their connection state."><img src="/static/img/ha-features/esphome-builder.webp" width="1000" height="667" alt="Official ESPHome Device Builder screen, showing devices and their connection state." loading="lazy" decoding="async"></a><figcaption>Official ESPHome Device Builder screen, showing devices and their connection state. · <a class="ext" href="https://esphome.io/install/getting-started/" target="_blank" rel="noopener">Official image</a></figcaption></figure>
+<figure class="ha-screen"><a href="/static/img/minha-instalacao-20261021/esphome-projetos-sanitizado.png" target="_blank" rel="noopener" aria-label="Enlarge: My projects in ESPHome Device Builder, showing the state of each device."><img src="/static/img/minha-instalacao-20261021/esphome-projetos-sanitizado.png" alt="My projects in ESPHome Device Builder, showing the state of each device." width="1697" height="927" loading="lazy" decoding="async"></a><figcaption>My projects in ESPHome Device Builder, showing the state of each device. Interface in Portuguese; one card is hidden.</figcaption></figure>
 
 1. In **Settings → Apps**, open the store and install **ESPHome Device Builder**.
 2. Start the App and open the web interface.

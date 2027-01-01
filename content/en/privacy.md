@@ -34,6 +34,12 @@ The service may use cookies and browser identifiers and receive information abou
 interactions, device and traffic source. These metrics help improve content and navigation.
 See [how Google uses data from partner sites and apps](https://policies.google.com/technologies/partner-sites).
 
+## Measuring this site's own ads
+
+The site also loads the **Google Ads tag**, used to measure ads that promote SmartHome-AI itself. It may
+use cookies and browser identifiers and, depending on account settings, help show those ads to previous
+visitors. You can adjust this in [Google's My Ad Center](https://myadcenter.google.com/).
+
 ## Advertising
 
 SmartHome-AI includes **Google AdSense** integration. Ad display depends on Google's approval and

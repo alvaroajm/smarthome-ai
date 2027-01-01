@@ -76,7 +76,7 @@ separadas para cada morador, em vez de compartilhar a senha do administrador.
 
 ## Quantos dispositivos Wi-Fi a casa aguenta?
 
-Roteadores domésticos comuns começam a sofrer entre 30 e 50 clientes. Sintomas: lentidão que "vem e vai",
+Roteadores domésticos comuns podem sofrer quando há muitos aparelhos conectados. Sintomas: lentidão que "vem e vai",
 aparelhos que somem à noite, latência alta em chamadas de vídeo.
 
 É exatamente por isso que a recomendação recorrente aqui é: **o que puder ser Zigbee ou Thread, não coloque
@@ -88,3 +88,5 @@ baixíssimo consumo, sem tocar no seu roteador.
 Um nobreak alimentando **roteador + ONT + servidor** mantém a casa (e o acesso remoto) viva durante quedas
 curtas. Com a integração NUT, o Home Assistant sabe que está na bateria e pode desligar cargas não
 essenciais, enviar notificação e se desligar com segurança antes que a bateria acabe.
+
+Fontes: [interferência entre Wi-Fi e Zigbee](https://www.zigbee2mqtt.io/advanced/zigbee/02_improve_network_range_and_stability.html) e [acesso remoto da Nabu Casa](https://www.nabucasa.com/config/remote/).

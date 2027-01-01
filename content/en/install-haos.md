@@ -11,7 +11,7 @@ level: basico
 section: artigo
 reading: 7 min read
 date: 2026-09-22
-updated: 2026-10-21
+updated: 2026-12-23
 tags: [Home Assistant]
 ---
 
@@ -21,7 +21,7 @@ tags: [Home Assistant]
 
 <div class="install-card-grid"><a class="install-card" href="/instalar-green/"><img src="/static/img/hardware/green.webp" width="800" height="533" alt="Home Assistant Green" loading="lazy" decoding="async"><span class="install-card-copy"><span class="eyebrow">01 / Ready to plug in</span><h3>Home Assistant Green</h3><span class="install-card-description">Connect network and power. Create your account and add the ZBT-2 through the screens.</span><span class="install-card-cta">Step-by-step guide (PT) →</span></span></a><a class="install-card" href="/instalar-raspberry-pi-5/"><img src="/static/img/devices/raspberry-pi-5-case.jpg" width="800" height="535" alt="Raspberry Pi 5 + NVMe" loading="lazy" decoding="async"><span class="install-card-copy"><span class="eyebrow">02 / Build your hub</span><h3>Raspberry Pi 5 + NVMe</h3><span class="install-card-description">Choose board, case and SSD. Prepare the NVMe on a Mac or PC and install HAOS.</span><span class="install-card-cta">Step-by-step guide (PT) →</span></span></a><a class="install-card" href="/instalar-mini-pc/"><img src="/static/img/hardware/n150.webp" width="800" height="800" alt="x86-64 mini PC" loading="lazy" decoding="async"><span class="install-card-copy"><span class="eyebrow">03 / Intel or AMD</span><h3>x86-64 mini PC</h3><span class="install-card-description">Prepare the USB stick and write HAOS to the internal SSD, with a visual walkthrough.</span><span class="install-card-cta">Step-by-step guide (PT) →</span></span></a></div>
 
-Not bought yet? [Compare the hardware, photos and prices](/#hardware-haos) (in Portuguese).
+Not bought yet? [Compare the hardware](/en/#hardware-haos).
 
 ## How to choose between the three
 
