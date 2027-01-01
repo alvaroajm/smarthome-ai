@@ -18,8 +18,8 @@ Dá para fazer tudo localmente, com qualidade melhor e sem mensalidade.
 
 ## Como ficou na minha casa
 
-Uso o **Scrypted** porque ele me permite enviar as câmeras direto para o **Apple HomeKit** e usar o
-**HomeKit Secure Video (HKSV)**, a gravação de câmeras da própria Apple. Assim, vejo tudo no aplicativo Casa.
+Uso o **Scrypted** porque ele me permite enviar as imagens das câmeras direto para o **Apple HomeKit** e usar o
+**HomeKit Secure Video (HKSV)**, o recurso de gravação da própria Apple.
 
 - **Câmeras:** Tapo TC70, Intelbras iM4 e um DVR Intelbras.
 - **Caminho das imagens:** câmeras → Home Assistant → Scrypted → HomeKit Secure Video.
