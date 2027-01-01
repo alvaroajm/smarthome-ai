@@ -9,7 +9,7 @@ featured: true
 level: avancado
 reading: 9 min de leitura
 date: 2026-09-22
-updated: 2026-12-31
+updated: 2027-01-01
 tags: [Home Assistant]
 ---
 
@@ -20,7 +20,7 @@ que mora a decisão.
 
 ## Como ficou na minha casa
 
-Uso o Zigbee2MQTT na [minha casa](/minha-instalacao/), com **98 dispositivos**. O coordenador é o ZBT-2, ligado por USB a
+Uso o Zigbee2MQTT na [minha casa](/minha-instalacao/), com **81 dispositivos**. O coordenador é o ZBT-2, ligado por USB a
 um mini-PC que roda só o Home Assistant OS.
 
 - **Por que escolhi o Zigbee2MQTT:** ele é compatível com mais aparelhos e permite configurar mais coisas. Em troca,
